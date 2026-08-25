@@ -4,9 +4,9 @@ import { SITE_URL, PHONE_URL, WHATSAPP_URL, BUSINESS } from "@/lib/constants";
 import BreadcrumbNav from "@/components/ui/BreadcrumbNav";
 
 export const metadata: Metadata = {
-  title: "Customer Reviews & Testimonials – Kovai Safety Nets Coimbatore",
+  title: "Customer Reviews | Kovai Safety Nets Coimbatore",
   description:
-    "Read what our customers in Coimbatore say about Kovai Safety Nets. 4.9/5 rating based on real reviews for balcony nets, invisible grills, pet nets, and more.",
+    "Read real customer reviews for Kovai Safety Nets in Coimbatore. 4.9/5 rating for balcony nets, invisible grills & pet safety nets. Call 7708414857.",
   alternates: { canonical: `${SITE_URL}/testimonials/` },
 };
 

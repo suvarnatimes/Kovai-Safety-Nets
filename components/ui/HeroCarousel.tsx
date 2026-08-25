@@ -5,45 +5,45 @@ import Image from "next/image";
 const HERO_SLIDES = [
   {
     src: "/images/services/balcony-safety-nets.webp",
-    alt: "Balcony Safety Nets Coimbatore",
+    alt: "Balcony safety net installation for apartments in Coimbatore",
     title: "Balcony Safety Nets",
     subtitle: "100% UV-Stabilised Nylon Mesh",
   },
   {
     src: "/images/services/balcony-invisible-grills.webp",
-    alt: "Balcony Invisible Grills Coimbatore",
+    alt: "Stainless steel invisible grill installation in Coimbatore",
     title: "Invisible Grills",
     subtitle: "SS 316 Marine Grade Cables",
   },
   {
     src: "/images/services/pet-safety-nets.webp",
-    alt: "Pet Safety Nets Coimbatore",
+    alt: "Pet safety net for cats and dogs in Coimbatore",
     title: "Pet Safety Nets",
     subtitle: "Cat & Dog Escape-Proof Nets",
   },
   {
     src: "/images/services/child-safety-nets.webp",
-    alt: "Child Safety Nets Coimbatore",
+    alt: "Child safety net installation on balcony in Coimbatore",
     title: "Child Safety Nets",
     subtitle: "Fine Mesh Fall Protection",
   },
   {
     src: "/images/hero-1.jpg",
-    alt: "Professional Safety Net Installation",
+    alt: "Professional safety net installers in Coimbatore",
     title: "Expert Installation",
     subtitle: "Same Day Free Site Survey",
   },
   {
     src: "/images/services/monkey-safety-nets.webp",
-    alt: "Monkey Safety Nets Coimbatore",
+    alt: "Heavy duty monkey safety net for hillside homes in Coimbatore",
     title: "Monkey Protection Nets",
     subtitle: "Heavy Duty PP Safety Nets",
   },
   {
-    src: "/images/services/industrial-safety-nets.webp",
-    alt: "Industrial Safety Nets Coimbatore",
-    title: "Industrial Safety Nets",
-    subtitle: "EN 1263 Certified Site Nets",
+    src: "/images/services/apartment-safety-nets.webp",
+    alt: "Comprehensive apartment safety nets in Coimbatore",
+    title: "Apartment Safety Nets",
+    subtitle: "Society Wide Netting Solutions",
   },
 ];
 

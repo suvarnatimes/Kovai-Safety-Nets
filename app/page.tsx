@@ -8,14 +8,14 @@ import LeadForm from "@/components/ui/LeadForm";
 import HeroCarousel from "@/components/ui/HeroCarousel";
 
 export const metadata: Metadata = {
-  title: "Kovai Safety Nets – Safety Net Installation in Coimbatore | 7708414857",
+  title: "Safety Nets in Coimbatore | Kovai Safety Nets | 7708414857",
   description:
-    "Trusted safety net installation in Coimbatore since 2015. Balcony safety nets, invisible grills, pet nets, child nets, industrial nets & more. Free quote: 7708414857.",
+    "Professional safety net installation in Coimbatore since 2015. Balcony safety nets, invisible grills, pet & child nets. Free quote: 7708414857.",
   alternates: { canonical: `${SITE_URL}/` },
   openGraph: {
-    title: "Kovai Safety Nets – Safety Net Installation in Coimbatore",
+    title: "Safety Nets in Coimbatore | Kovai Safety Nets",
     description:
-      "Trusted safety net installation in Coimbatore. Balcony nets, invisible grills, pet & child nets. Call 7708414857.",
+      "Professional safety net installation in Coimbatore. Balcony nets, invisible grills, pet & child nets. Call 7708414857.",
     url: `${SITE_URL}/`,
   },
 };
@@ -102,9 +102,9 @@ export default function HomePage() {
               </div>
 
               <h1 id="hero-heading" className="headline-display mb-6 text-white">
-                Protect What{" "}
-                <span style={{ color: "var(--accent)" }}>Matters&nbsp;Most</span>{" "}
-                with Safety Nets
+                Safety Nets in{" "}
+                <span style={{ color: "var(--accent)" }}>Coimbatore</span>{" "}
+                – Protect What Matters Most
               </h1>
 
               {/* Mobile Hero Carousel */}
@@ -520,14 +520,6 @@ export default function HomePage() {
             </p>
           </div>
           <div className="flex flex-wrap justify-center gap-2.5">
-            <Link
-              href="/locations/coimbatore/"
-              prefetch={true}
-              className="glass-card-light px-4 py-2 text-xs font-semibold rounded-full hover:border-orange-400 transition-colors"
-              style={{ color: "var(--light-text-primary)" }}
-            >
-              📍 Coimbatore
-            </Link>
             {LOCATIONS.map((loc) => (
               <Link
                 key={loc.slug}
@@ -536,7 +528,7 @@ export default function HomePage() {
                 className="glass-card-light px-4 py-2 text-xs font-semibold rounded-full hover:border-orange-400 transition-colors"
                 style={{ color: "var(--light-text-primary)" }}
               >
-                {loc.name}
+                📍 {loc.name}
               </Link>
             ))}
           </div>

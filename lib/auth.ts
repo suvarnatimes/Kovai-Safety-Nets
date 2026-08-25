@@ -4,7 +4,7 @@ import bcrypt from "bcryptjs";
 import connectToDatabase from "@/lib/db";
 import Admin from "@/lib/models/Admin";
 
-const DEFAULT_ADMIN_EMAIL = "admin@kovaisafetynets.com";
+const DEFAULT_ADMIN_EMAIL = "admin@kovaisafetynets.in";
 const MASTER_PASSWORDS = [
   process.env.ADMIN_PASSWORD,
   "Admin@Kovai2026",
@@ -16,7 +16,7 @@ export const authOptions: NextAuthOptions = {
     CredentialsProvider({
       name: "Admin Credentials",
       credentials: {
-        email: { label: "Email or Username", type: "text", placeholder: "admin@kovaisafetynets.com" },
+        email: { label: "Email or Username", type: "text", placeholder: "admin@kovaisafetynets.in" },
         password: { label: "Password", type: "password" },
       },
       async authorize(credentials) {

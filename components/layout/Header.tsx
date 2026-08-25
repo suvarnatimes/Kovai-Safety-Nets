@@ -177,6 +177,13 @@ export default function Header() {
             href={PHONE_URL}
             className="nav-cta-btn hidden sm:inline-flex items-center justify-center gap-1.5 font-semibold rounded-full px-4 py-2 text-xs sm:text-sm shadow-md transition-all duration-300 active:scale-95"
             aria-label={`Call Kovai Safety Nets at ${BUSINESS.phone}`}
+            onClick={() =>
+              typeof window !== "undefined" &&
+              (window as any).gtag?.("event", "click_to_call", {
+                event_category: "contact",
+                event_label: "header_cta_desktop",
+              })
+            }
           >
             📞 Get Free Quote
           </a>
@@ -265,7 +272,15 @@ export default function Header() {
               <a
                 href={PHONE_URL}
                 className="flex-1 nav-cta-btn inline-flex items-center justify-center gap-1.5 font-semibold rounded-full py-2.5 text-xs text-center"
-                onClick={() => setMobileOpen(false)}
+                onClick={() => {
+                  setMobileOpen(false);
+                  if (typeof window !== "undefined") {
+                    (window as any).gtag?.("event", "click_to_call", {
+                      event_category: "contact",
+                      event_label: "header_cta_mobile",
+                    });
+                  }
+                }}
               >
                 📞 Call Now
               </a>
@@ -278,7 +293,15 @@ export default function Header() {
                     ? "border-white/20 text-white bg-white/10"
                     : "border-black/20 text-slate-800 bg-black/5"
                 }`}
-                onClick={() => setMobileOpen(false)}
+                onClick={() => {
+                  setMobileOpen(false);
+                  if (typeof window !== "undefined") {
+                    (window as any).gtag?.("event", "whatsapp_click", {
+                      event_category: "contact",
+                      event_label: "header_whatsapp_mobile",
+                    });
+                  }
+                }}
               >
                 💬 WhatsApp
               </a>

@@ -62,11 +62,24 @@ export default async function ServiceDetailPage({
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: service.title,
+    name: `${service.title} in Coimbatore`,
     description: service.description,
-    provider: { "@type": "LocalBusiness", name: BUSINESS.name },
+    provider: {
+      "@type": "LocalBusiness",
+      name: BUSINESS.name,
+      telephone: BUSINESS.phoneE164,
+      email: BUSINESS.email,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Coimbatore",
+        addressRegion: "Tamil Nadu",
+        postalCode: "641001",
+        addressCountry: "IN",
+      },
+    },
     areaServed: { "@type": "City", name: "Coimbatore" },
     url: `${SITE_URL}/services/${slug}/`,
+    image: `${SITE_URL}${service.image}`,
   };
 
   const faqSchema = {
@@ -77,6 +90,31 @@ export default async function ServiceDetailPage({
       name: faq.question,
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${SITE_URL}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Services",
+        item: `${SITE_URL}/#services`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: service.title,
+        item: `${SITE_URL}/services/${slug}/`,
+      },
+    ],
   };
 
   const relatedServices = SERVICES.filter((s) => s.slug !== slug).slice(0, 4);
@@ -90,6 +128,10 @@ export default async function ServiceDetailPage({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Banner (DARK) */}
@@ -134,6 +176,7 @@ export default async function ServiceDetailPage({
                 alt={`${service.title} installed by Kovai Safety Nets in Coimbatore`}
                 width={600}
                 height={400}
+                sizes="(max-width: 768px) 100vw, 600px"
                 priority
                 className="object-cover w-full h-80"
               />
@@ -233,6 +276,7 @@ export default async function ServiceDetailPage({
                   alt={`${service.title} installation example ${n} — Kovai Safety Nets Coimbatore`}
                   width={400}
                   height={260}
+                  sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 400px"
                   loading="lazy"
                   className="object-cover w-full h-full"
                 />

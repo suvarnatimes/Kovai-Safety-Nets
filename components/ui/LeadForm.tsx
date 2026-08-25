@@ -1,3 +1,4 @@
+"use client";
 import { BUSINESS, PHONE_URL, WHATSAPP_URL } from "@/lib/constants";
 
 interface LeadFormProps {
@@ -13,6 +14,32 @@ export default function LeadForm({
   formId = "lead-form",
   serviceOptions,
 }: LeadFormProps) {
+  const handleSubmit = () => {
+    if (typeof window !== "undefined" && (window as any).gtag) {
+      (window as any).gtag("event", "quote_form_submit", {
+        event_category: "lead_generation",
+        event_label: heading,
+      });
+    }
+  };
+
+  const handlePhoneClick = () => {
+    if (typeof window !== "undefined" && (window as any).gtag) {
+      (window as any).gtag("event", "click_to_call", {
+        event_category: "contact",
+        event_label: `lead_form_${formId}`,
+      });
+    }
+  };
+
+  const handleWhatsAppClick = () => {
+    if (typeof window !== "undefined" && (window as any).gtag) {
+      (window as any).gtag("event", "whatsapp_click", {
+        event_category: "contact",
+        event_label: `lead_form_${formId}`,
+      });
+    }
+  };
   const services = serviceOptions ?? [
     "Balcony Safety Nets",
     "Balcony Invisible Grills",
@@ -45,6 +72,7 @@ export default function LeadForm({
         id={formId}
         action="https://formspree.io/f/YOUR_FORM_ID"
         method="POST"
+        onSubmit={handleSubmit}
         className="space-y-4"
       >
         {/* Hidden fields */}
@@ -140,7 +168,12 @@ export default function LeadForm({
 
         <p className="text-xs text-center pt-2" style={{ color: "var(--dark-text-tertiary)" }}>
           Or reach us directly:{" "}
-          <a href={PHONE_URL} style={{ color: "var(--accent)" }} className="font-semibold hover:underline">
+          <a
+            href={PHONE_URL}
+            onClick={handlePhoneClick}
+            style={{ color: "var(--accent)" }}
+            className="font-semibold hover:underline"
+          >
             📞 {BUSINESS.phone}
           </a>{" "}
           ·{" "}
@@ -148,6 +181,7 @@ export default function LeadForm({
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={handleWhatsAppClick}
             className="text-emerald-400 font-semibold hover:underline"
           >
             💬 WhatsApp

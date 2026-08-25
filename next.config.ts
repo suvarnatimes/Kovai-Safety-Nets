@@ -11,6 +11,43 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "kovaisafetynets.in",
+          },
+        ],
+        destination: "https://www.kovaisafetynets.in/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "kovaisafetynets.com",
+          },
+        ],
+        destination: "https://www.kovaisafetynets.in/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.kovaisafetynets.com",
+          },
+        ],
+        destination: "https://www.kovaisafetynets.in/:path*",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

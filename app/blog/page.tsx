@@ -9,33 +9,44 @@ import { optimizeCloudinaryUrl } from "@/lib/cloudinary";
 export const revalidate = 60; // Cache page for 60 seconds (ISR with instant revalidation on update)
 
 export const metadata: Metadata = {
-  title: "Safety Net Tips & Local SEO Blog – Kovai Safety Nets Coimbatore",
+  title: "Safety Net Guides & Tips | Kovai Safety Nets Blog",
   description:
-    "Expert articles on safety nets, home safety, and local news from Kovai Safety Nets. Read tips on choosing the right safety net for your Coimbatore home.",
+    "Expert guides on safety nets, invisible grills, pet safety, and apartment netting for Coimbatore residents. Read tips from Kovai Safety Nets.",
   alternates: { canonical: `${SITE_URL}/blog/` },
 };
 
 const DEFAULT_BLOG_POSTS = [
   {
-    _id: "default-1",
-    slug: "how-to-choose-the-right-safety-net-for-your-balcony",
-    title: "How to Choose the Right Safety Net for Your Balcony",
-    content: "Not all safety nets are the same. Learn about mesh sizes, materials (HDPE vs. PP), UV rating, and how to pick the right net for your balcony type and usage in Coimbatore.",
-    createdAt: "2024-03-15",
+    _id: "post-1",
+    slug: "balcony-safety-net-vs-invisible-grill-coimbatore",
+    title: "Balcony Safety Net vs Invisible Grill in Coimbatore: Which is Best for Your Apartment?",
+    content:
+      "Comparing nylon balcony safety nets vs SS 316 invisible grills for Coimbatore apartments. Find the right choice for cost, aesthetics, child safety, and high-floor wind durability.",
+    createdAt: "2024-03-20",
   },
   {
-    _id: "default-2",
-    slug: "invisible-grills-vs-safety-nets-which-is-better",
-    title: "Invisible Grills vs Safety Nets — Which Is Better for Coimbatore Apartments?",
-    content: "A detailed comparison of stainless steel invisible grills and nylon safety nets for balconies. We cover cost, aesthetics, durability, and safety for each option.",
-    createdAt: "2024-02-20",
+    _id: "post-2",
+    slug: "is-balcony-safety-net-safe-for-cats",
+    title: "Is a Balcony Safety Net Safe for Cats? Complete Feline Balcony Protection Guide",
+    content:
+      "Discover why HDPE nylon safety nets are 100% safe for cats and kittens in Coimbatore high-rises. Learn about mesh sizes, claw resistance, and full-enclosure setups.",
+    createdAt: "2024-03-10",
   },
   {
-    _id: "default-3",
-    slug: "monkey-menace-in-coimbatore-how-to-protect-your-home",
-    title: "Monkey Menace in Coimbatore — How to Protect Your Home Effectively",
-    content: "Hillside areas like Kovaipudur and Vadavalli face increasing monkey intrusion. Here is everything you need to know about humane, effective monkey-proofing solutions.",
-    createdAt: "2024-01-10",
+    _id: "post-3",
+    slug: "how-much-does-apartment-wide-safety-netting-cost-housing-society",
+    title: "How Much Does Apartment-Wide Safety Netting Cost for a Housing Society in Coimbatore?",
+    content:
+      "A complete budgeting guide for Coimbatore housing societies and RWAs planning complex-wide safety netting for balconies, ducts, staircases, and open terraces.",
+    createdAt: "2024-02-28",
+  },
+  {
+    _id: "post-4",
+    slug: "how-to-protect-balcony-from-monkeys-in-coimbatore",
+    title: "How to Protect Your Balcony from Monkeys in Coimbatore: Hillside Suburbs Guide",
+    content:
+      "Effective, humane solutions to stop monkey troops invading your balcony and kitchen in Coimbatore hillside localities like Vadavalli, Kovaipudur, and Maruthamalai.",
+    createdAt: "2024-02-15",
   },
 ];
 

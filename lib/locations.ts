@@ -14,110 +14,110 @@ export const LOCATIONS: Location[] = [
     name: "RS Puram",
     district: "Coimbatore",
     description:
-      "RS Puram is a well-established residential neighbourhood in central Coimbatore, known for its apartment complexes and independent houses. Kovai Safety Nets provides prompt safety net installation services across RS Puram.",
-    landmarks: ["Race Course Road", "Nehru Street", "Dr Nanjappa Road"],
-    metaTitle: "Safety Nets in RS Puram, Coimbatore | Kovai Safety Nets",
+      "RS Puram (Rathinasabapathy Puram) is Coimbatore's premier heritage residential and shopping neighborhood, distinguished by tree-lined avenues like DB Road and TVS Nagar. The area features a mix of luxury multi-storey apartment complexes, independent bungalows, and modern duplex homes. Due to older high-rise balcony heights and heavy pigeon roosting around mature avenue trees, residents frequently require high-tension balcony safety nets, pigeon exclusion netting, and stainless steel invisible grills. Kovai Safety Nets provides same-day on-site inspection and custom net installations across all RS Puram streets.",
+    landmarks: ["DB Road", "Thiruvenkatasamy Road", "Cowley Brown Road", "RS Puram Post Office"],
+    metaTitle: "Safety Nets in RS Puram Coimbatore | Kovai Safety Nets",
     metaDescription:
-      "Professional safety net installation in RS Puram, Coimbatore. Balcony nets, invisible grills, pet nets & more. Same-day quotes. Call 7708414857.",
+      "Safety net installation in RS Puram, Coimbatore. Balcony safety nets, invisible grills & pet nets for apartments. Same-day site visit: 7708414857.",
   },
   {
     slug: "saibaba-colony",
     name: "Saibaba Colony",
     district: "Coimbatore",
     description:
-      "Saibaba Colony is a prime residential area in Coimbatore with numerous gated communities and high-rise apartments. Kovai Safety Nets is a trusted safety net provider in Saibaba Colony.",
-    landmarks: ["Saibaba Temple Road", "Avinashi Road", "Nehru Nagar"],
-    metaTitle: "Safety Nets in Saibaba Colony, Coimbatore | Kovai Safety Nets",
+      "Saibaba Colony is a prestigious, upscale residential corridor in central Coimbatore centered around the historic Saibaba Temple and NSR Road commercial stretch. Comprising upscale gated communities, multi-level residential apartments, and independent villas along Alagesan Road and Bharati Park, the neighborhood requires durable child fall protection and aesthetic balcony solutions. Kovai Safety Nets installs UV-stabilised balcony safety nets, invisible grills with SS 316 marine-grade cables, and staircase safety netting tailored for Saibaba Colony residences.",
+    landmarks: ["Saibaba Temple", "NSR Road", "Bharati Park Road", "Alagesan Road"],
+    metaTitle: "Safety Nets Saibaba Colony Coimbatore | Kovai Nets",
     metaDescription:
-      "Expert safety net services in Saibaba Colony, Coimbatore. Balcony safety nets, invisible grills, child safety nets. Call 7708414857 for free quote.",
+      "Expert safety net installation in Saibaba Colony, Coimbatore. Balcony safety nets, SS invisible grills & child nets. Free quote: 7708414857.",
   },
   {
     slug: "gandhipuram",
     name: "Gandhipuram",
     district: "Coimbatore",
     description:
-      "Gandhipuram is the commercial and transport hub of Coimbatore, with dense residential apartment complexes. Kovai Safety Nets covers all safety net requirements in Gandhipuram and surrounding areas.",
-    landmarks: ["Gandhipuram Bus Stand", "Cross Cut Road", "Big Bazaar Street"],
-    metaTitle: "Safety Nets in Gandhipuram, Coimbatore | Kovai Safety Nets",
+      "Gandhipuram serves as Coimbatore's central commercial, transit, and high-density residential hub, situated around Cross Cut Road, 100 Feet Road, and Dr. Nanjappa Road. The locality features multi-storey apartment blocks, staff residential quarters, and commercial-cum-residential complexes. With open building ventilation ducts and multi-floor balconies, Gandhipuram properties frequently require duct area safety nets, pigeon protection nets, and child balcony netting. Kovai Safety Nets delivers prompt, zero-drilling-damage safety netting across all Gandhipuram zones.",
+    landmarks: ["Cross Cut Road", "100 Feet Road", "Gandhipuram Central Bus Stand", "Dr Nanjappa Road"],
+    metaTitle: "Safety Nets in Gandhipuram Coimbatore | Kovai Nets",
     metaDescription:
-      "Safety net installation in Gandhipuram, Coimbatore. Balcony nets, pet nets, staircase nets, invisible grills. Call 7708414857 for instant service.",
+      "Professional safety net installation in Gandhipuram, Coimbatore. Duct area nets, balcony safety nets & invisible grills. Call 7708414857.",
   },
   {
     slug: "peelamedu",
     name: "Peelamedu",
     district: "Coimbatore",
     description:
-      "Peelamedu is a rapidly developing residential and IT corridor in Coimbatore, home to many modern apartment complexes near PSG Tech and the Airport. Kovai Safety Nets serves Peelamedu with fast installation services.",
-    landmarks: ["PSG Tech", "Coimbatore Airport", "Avinashi Road"],
-    metaTitle: "Safety Nets in Peelamedu, Coimbatore | Kovai Safety Nets",
+      "Peelamedu is Coimbatore's bustling educational and IT corridor along Avinashi Road, housing premier institutions like PSG College of Technology, Coimbatore Institute of Technology (CIT), and the Coimbatore International Airport. The locality is characterized by modern high-rise gated apartment towers, student hostels, and IT professional residential townships. High-floor apartments require certified fall-protection balcony nets, invisible SS grills, and cat/pet safety netting. Kovai Safety Nets offers certified, fast installation with a 1-year warranty across Peelamedu.",
+    landmarks: ["PSG Tech", "Avinashi Road", "CIT College", "Coimbatore International Airport"],
+    metaTitle: "Safety Nets in Peelamedu Coimbatore | Kovai Nets",
     metaDescription:
-      "Safety nets in Peelamedu, Coimbatore — balcony nets, invisible grills, child nets, pet nets. Near PSG Tech and Airport. Call 7708414857.",
+      "Balcony safety nets & invisible grills in Peelamedu, Coimbatore near PSG Tech & Airport. Child & pet fall safety nets. Free quote: 7708414857.",
   },
   {
     slug: "singanallur",
     name: "Singanallur",
     district: "Coimbatore",
     description:
-      "Singanallur is a large residential area in south-east Coimbatore with many apartment complexes and independent homes. Kovai Safety Nets offers full safety net services across Singanallur.",
-    landmarks: ["Singanallur Lake", "Trichy Road", "Ondipudur"],
-    metaTitle: "Safety Nets in Singanallur, Coimbatore | Kovai Safety Nets",
+      "Singanallur is a major residential and commercial locality along Trichy Road in south-east Coimbatore, adjacent to Singanallur Lake and the Ondipudur corridor. The area encompasses large apartment housing societies, multi-unit residential communities, and standalone family houses. Open balcony facades, staircase banisters, and internal building lightwells need robust fall containment and bird deterrents. Kovai Safety Nets provides customized HDPE safety nets, coconut tree nets, and staircase netting across Singanallur.",
+    landmarks: ["Singanallur Lake", "Trichy Road", "Ondipudur Flyover", "Kamarajar Road"],
+    metaTitle: "Safety Nets Singanallur Coimbatore | Kovai Nets",
     metaDescription:
-      "Safety net installation in Singanallur, Coimbatore. Balcony, staircase, pet, and child safety nets. Experienced local team. Call 7708414857.",
+      "Safety net installation in Singanallur, Coimbatore. Balcony nets, staircase nets, pet nets & invisible grills. Free measurement: 7708414857.",
   },
   {
     slug: "vadavalli",
     name: "Vadavalli",
     district: "Coimbatore",
     description:
-      "Vadavalli is a serene hillside locality on the western outskirts of Coimbatore, popular for villas and gated communities. Being near forested areas, monkey safety nets and bird nets are in high demand here.",
-    landmarks: ["Maruthamalai Temple Road", "Siruvani Road", "Madukkarai Road"],
-    metaTitle: "Safety Nets in Vadavalli, Coimbatore | Kovai Safety Nets",
+      "Vadavalli is a picturesque hillside residential suburb nestled at the foothills of the Western Ghats along Maruthamalai Road and Siruvani Main Road. Known for its independent villas, premium gated row houses, and retirement communities, Vadavalli's proximity to forest fringes creates serious monkey intrusion challenges. Troop raids through balconies and open kitchen utility windows make heavy-duty monkey safety nets and bird nets essential. Kovai Safety Nets specializes in steel-wire-reinforced anti-monkey netting and balcony grills across Vadavalli.",
+    landmarks: ["Maruthamalai Temple Road", "Siruvani Main Road", "Navavoor Pirivu", "Maharani Avenue"],
+    metaTitle: "Safety Nets in Vadavalli Coimbatore | Kovai Nets",
     metaDescription:
-      "Safety net services in Vadavalli, Coimbatore. Monkey nets, balcony nets, invisible grills for hillside homes. Call 7708414857.",
+      "Monkey safety nets & balcony nets in Vadavalli, Coimbatore for hillside villas and apartments. Humane anti-monkey netting. Call 7708414857.",
   },
   {
     slug: "saravanampatti",
     name: "Saravanampatti",
     district: "Coimbatore",
     description:
-      "Saravanampatti is Coimbatore's fastest-growing IT suburb, home to tech parks and modern apartment complexes. Kovai Safety Nets serves the Saravanampatti corridor with premium safety net solutions.",
-    landmarks: ["TIDEL Park", "Avinashi Road", "Neelikonampalayam"],
-    metaTitle: "Safety Nets in Saravanampatti, Coimbatore | Kovai Safety Nets",
+      "Saravanampatti is Coimbatore's premier IT hub and fastest-expanding suburb, located along Sathy Road near TIDEL Park Coimbatore, CHIL SEZ (Keeranatham), and major software campuses. The locality is dominated by large modern gated communities and 10+ storey high-rise apartment towers (such as Casagrand, Sreevatsa, and Sahara). High-altitude wind loads and elevated balconies demand marine-grade SS 316 invisible grills, child safety netting, and cat-proof window meshes. Kovai Safety Nets provides expert high-rise installations across Saravanampatti.",
+    landmarks: ["TIDEL Park Coimbatore", "CHIL SEZ Keeranatham", "Sathy Road", "KGISL Campus"],
+    metaTitle: "Safety Nets Saravanampatti Coimbatore | Kovai Nets",
     metaDescription:
-      "Premium safety net installation in Saravanampatti, Coimbatore. Balcony nets, invisible grills, pet safety nets. Call 7708414857.",
+      "High-rise balcony safety nets & SS invisible grills in Saravanampatti IT corridor, Coimbatore. Child & pet safety nets. Free quote: 7708414857.",
   },
   {
     slug: "kovaipudur",
     name: "Kovaipudur",
     district: "Coimbatore",
     description:
-      "Kovaipudur is a picturesque hillside residential area on the southern outskirts of Coimbatore, popular for its calm environment and proximity to forests. Monkey intrusion and bird nesting are common concerns addressed by Kovai Safety Nets.",
-    landmarks: ["Kovaipudur Main Road", "Perur Chettipalayam Road"],
-    metaTitle: "Safety Nets in Kovaipudur, Coimbatore | Kovai Safety Nets",
+      "Kovaipudur, often affectionately called 'Little Ooty' for its cool micro-climate and verdant hill surroundings, is a peaceful residential township on the southern slopes of Coimbatore near Perur. Dominated by individual villas, bungalows, and gated communities, its closeness to forest hills brings heavy wildlife interaction including macaque monkeys, wild pigeons, and coconut tree drop hazards. Kovai Safety Nets installs heavy-duty knotted anti-monkey nets, coconut tree safety netting, and balcony fall protection throughout Kovaipudur.",
+    landmarks: ["Kovaipudur 'V' Junction", "Sri Krishna Institutions", "Perur Chettipalayam Road", "Ayyappan Temple"],
+    metaTitle: "Safety Nets in Kovaipudur Coimbatore | Kovai Nets",
     metaDescription:
-      "Safety nets in Kovaipudur, Coimbatore. Monkey nets, balcony safety nets, bird nets for hillside villas and apartments. Call 7708414857.",
+      "Anti-monkey nets, coconut tree nets & balcony safety nets in Kovaipudur, Coimbatore. Humane & durable protection. Call 7708414857.",
   },
   {
     slug: "pollachi",
     name: "Pollachi",
     district: "Coimbatore",
     description:
-      "Pollachi is a major town south of Coimbatore known for its agricultural heritage and growing residential sector. Kovai Safety Nets extends its service to Pollachi with the same quality and quick turnaround.",
-    landmarks: ["Pollachi Bus Stand", "Anaimalai Road", "Topslip Junction"],
+      "Pollachi is a prominent heritage town situated 40 km south of Coimbatore, known as the gateway to the Anaimalai Hills and celebrated for its extensive coconut groves, farmhouses, and expanding residential layouts. Independent multi-storey houses, villas, and farm properties in Pollachi require coconut tree safety nets to prevent damage from falling nuts, staircase banister nets for children, and balcony fall netting. Kovai Safety Nets sends dedicated installation teams to Pollachi with zero delay and full warranty support.",
+    landmarks: ["Pollachi Town Bus Stand", "Anaimalai Road", "Mahalingapuram", "Palakkad Road"],
     metaTitle: "Safety Nets in Pollachi | Kovai Safety Nets Coimbatore",
     metaDescription:
-      "Safety net installation in Pollachi. Balcony nets, staircase nets, coconut tree nets by Kovai Safety Nets. Call 7708414857 for service in Pollachi.",
+      "Safety net installation in Pollachi. Coconut tree safety nets, balcony nets, staircase nets & invisible grills. Free site visit: 7708414857.",
   },
   {
     slug: "sulur",
     name: "Sulur",
     district: "Coimbatore",
     description:
-      "Sulur is a fast-growing suburban town north-east of Coimbatore, near the Coimbatore Air Force Station, with many new residential developments. Kovai Safety Nets provides timely safety net installation in Sulur.",
-    landmarks: ["Sulur Air Force Station", "Trichy Road", "Avinashi Road"],
-    metaTitle: "Safety Nets in Sulur, Coimbatore | Kovai Safety Nets",
+      "Sulur is a rapidly developing eastern suburban hub situated near the Sulur Air Force Station along the Trichy-Avinashi Road bypass. The area features numerous newly constructed residential layouts, affordable apartment complexes, and gated villa communities. Families with infants and pets regularly require balcony safety nets, window child-proofing, and invisible grills to ensure fall protection without compromising breeze and sunlight. Kovai Safety Nets delivers prompt same-day quotes and expert safety installations across Sulur.",
+    landmarks: ["Sulur Air Force Station", "Sulur Lake", "Trichy Road Bypass", "Ranganathapuram"],
+    metaTitle: "Safety Nets in Sulur Coimbatore | Kovai Safety Nets",
     metaDescription:
-      "Safety net installation in Sulur, Coimbatore. Balcony nets, invisible grills, child & pet safety nets. Serving Sulur and nearby areas. Call 7708414857.",
+      "Balcony safety nets, invisible grills & child safety nets in Sulur, Coimbatore. Fast installation, free quote & warranty. Call 7708414857.",
   },
 ];
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SITE_URL } from "@/lib/constants";
 
 interface BreadcrumbItem {
   label: string;
@@ -17,7 +18,7 @@ export default function BreadcrumbNav({ items }: BreadcrumbProps) {
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      item: `https://kovaisafetynets.com${item.href}`,
+      item: `${SITE_URL}${item.href}`,
     })),
   };
 

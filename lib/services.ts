@@ -100,10 +100,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/balcony-safety-nets.webp",
     icon: "🏠",
-    metaTitle:
-      "Balcony Safety Nets in Coimbatore | Kovai Safety Nets | 7708414857",
+    metaTitle: "Balcony Safety Nets Coimbatore | Kovai Safety Nets",
     metaDescription:
-      "Expert balcony safety net installation in Coimbatore. UV-stabilised nylon nets to protect children, pets & elderly from balcony falls. Call 7708414857 for free quote.",
+      "Expert balcony safety net installation in Coimbatore. UV-stabilised nylon nets for child & pet fall protection. Free quote: 7708414857.",
     keywords: [
       "balcony safety nets Coimbatore",
       "balcony net installation",
@@ -189,10 +188,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/balcony-invisible-grills.webp",
     icon: "🔒",
-    metaTitle:
-      "Invisible Grills for Balcony in Coimbatore | Kovai Safety Nets",
+    metaTitle: "Invisible Grills Coimbatore | SS Balcony Grills",
     metaDescription:
-      "Premium stainless steel invisible grills in Coimbatore. Modern, rust-free balcony grills with unobstructed views. Child-safe, 5-year warranty. Call 7708414857.",
+      "Marine-grade SS 316 invisible grills for Coimbatore balconies. Modern, rust-free & child-safe with panoramic views. Call 7708414857.",
     keywords: [
       "invisible grills Coimbatore",
       "balcony invisible grills",
@@ -270,9 +268,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/staircase-safety-nets.webp",
     icon: "🪜",
-    metaTitle: "Staircase Safety Nets in Coimbatore | Kovai Safety Nets",
+    metaTitle: "Staircase Safety Nets Coimbatore | Kovai Safety Nets",
     metaDescription:
-      "Staircase safety net installation in Coimbatore for homes and apartments. Prevents children and pets from falling through railings. Call 7708414857.",
+      "Durable staircase safety net installation in Coimbatore for duplex homes & apartments. Banister void fall protection. Call 7708414857.",
     keywords: [
       "staircase safety nets Coimbatore",
       "staircase net installation",
@@ -353,9 +351,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/apartment-safety-nets.webp",
     icon: "🏢",
-    metaTitle: "Apartment Safety Nets Coimbatore | Housing Complex Nets",
+    metaTitle: "Apartment Safety Nets Coimbatore | Society Solutions",
     metaDescription:
-      "Complete apartment safety net solutions in Coimbatore for housing societies and complexes. Bulk pricing, NBC-compliant. Call 7708414857.",
+      "Complete apartment safety net solutions for housing societies in Coimbatore. Balcony, duct & window nets at bulk rates. Call 7708414857.",
     keywords: [
       "apartment safety nets Coimbatore",
       "housing complex safety nets",
@@ -435,9 +433,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/sports-safety-nets.webp",
     icon: "⚽",
-    metaTitle: "Sports Safety Nets Coimbatore | Cricket Practice & Turf Nets",
+    metaTitle: "Sports Safety Nets Coimbatore | Turf & Cricket Nets",
     metaDescription:
-      "High quality sports safety nets in Coimbatore for cricket practice, football turfs, and sports courts. UV-stabilised HDPE nets. Call 7708414857 for free quote.",
+      "Heavy-duty sports safety nets in Coimbatore for cricket practice, football turfs & sports complexes. UV-stabilised HDPE. Call 7708414857.",
     keywords: [
       "sports safety nets Coimbatore",
       "cricket practice nets Coimbatore",
@@ -519,7 +517,7 @@ export const SERVICES: Service[] = [
     icon: "🏛️",
     metaTitle: "Duct Area Safety Nets Coimbatore | Building Shaft Nets",
     metaDescription:
-      "Safety nets for building duct shafts and ventilation areas in Coimbatore. Prevents falls and keeps birds out. Call 7708414857 for a free quote.",
+      "Duct area safety net installation in Coimbatore. Seal open building ventilation shafts, prevent falls & keep birds out. Call 7708414857.",
     keywords: [
       "duct area safety nets Coimbatore",
       "building shaft safety nets",
@@ -604,9 +602,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/pet-safety-nets.webp",
     icon: "🐾",
-    metaTitle: "Pet Safety Nets in Coimbatore | Cat & Dog Safety Nets",
+    metaTitle: "Pet Safety Nets Coimbatore | Cat & Dog Balcony Nets",
     metaDescription:
-      "Pet safety nets for cats and dogs in Coimbatore apartments. Balcony and window safety nets that are soft, non-toxic, and escape-proof. Call 7708414857.",
+      "Pet safety nets for cats & dogs in Coimbatore apartments. Soft, non-toxic, escape-proof balcony & window nets. Call 7708414857 for quote.",
     keywords: [
       "pet safety nets Coimbatore",
       "cat safety nets",
@@ -686,9 +684,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/child-safety-nets.webp",
     icon: "👶",
-    metaTitle: "Child Safety Nets Coimbatore | Baby Proofing Nets",
+    metaTitle: "Child Safety Nets Coimbatore | Balcony & Window Nets",
     metaDescription:
-      "Child safety nets in Coimbatore for balconies, windows, and terraces. Fine 25 mm mesh, IS 1432 tested, non-toxic. Protect your toddler. Call 7708414857.",
+      "Child safety nets in Coimbatore for balconies, windows & terraces. 25mm fine mesh, IS 1432 tested & non-toxic. Protect toddlers: 7708414857.",
     keywords: [
       "child safety nets Coimbatore",
       "baby proofing nets",
@@ -769,9 +767,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/monkey-safety-nets.webp",
     icon: "🐒",
-    metaTitle: "Monkey Nets in Coimbatore | Anti-Monkey Safety Nets",
+    metaTitle: "Monkey Safety Nets Coimbatore | Anti-Monkey Nets",
     metaDescription:
-      "Monkey-proof safety nets for homes near forest areas in Coimbatore. Heavy-duty PP nets to prevent monkey entry. Humane and effective. Call 7708414857.",
+      "Heavy-duty monkey safety nets for hillside homes in Coimbatore. Prevent monkey intrusions through balconies & windows. Free quote: 7708414857.",
     keywords: [
       "monkey nets Coimbatore",
       "anti-monkey nets",
@@ -852,9 +850,9 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/cloth-hangers.webp",
     icon: "👕",
-    metaTitle: "Cloth Drying Hangers Coimbatore | Balcony Hanger Installation",
+    metaTitle: "Balcony Cloth Drying Hangers Coimbatore | Kovai Nets",
     metaDescription:
-      "Balcony cloth drying hanger installation in Coimbatore. Wall-mounted and ceiling-mounted rust-proof hangers for apartments. Call 7708414857 for a free quote.",
+      "Balcony cloth drying hanger installation in Coimbatore. Wall & ceiling mounted rust-proof pulley & pull-out hangers. Call 7708414857.",
     keywords: [
       "cloth hangers Coimbatore",
       "balcony cloth drying hanger",

@@ -20,7 +20,7 @@ export const BUSINESS = {
     latitude: "11.0168",
     longitude: "76.9558",
   },
-  url: "https://kovaisafetynets.com",
+  url: "https://www.kovaisafetynets.in",
   logo: "/images/logo.webp",
   openingHours: ["Mo-Sa 08:00-20:00", "Su 09:00-18:00"],
   openingHoursDisplay: {

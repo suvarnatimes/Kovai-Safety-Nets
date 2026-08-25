@@ -5,7 +5,7 @@ Disallow: /admin/
 Disallow: /api/
 
 # Host
-Host: https://kovaisafetynets.com
+Host: https://www.kovaisafetynets.in
 
 # Sitemaps
-Sitemap: https://kovaisafetynets.com/sitemap.xml
+Sitemap: https://www.kovaisafetynets.in/sitemap.xml

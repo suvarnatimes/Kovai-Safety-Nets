@@ -60,8 +60,8 @@ npx tsx scripts/seed.ts
 ```
 
 ### Initial Admin Credentials:
-- **URL**: `http://localhost:3000/admin/login`
-- **Email**: `admin@kovaisafetynets.com`
+- **URL**: `https://kovaisafetynets.in/admin/login` (or `http://localhost:3000/admin/login`)
+- **Email / Username**: `admin@kovaisafetynets.in` (or `admin`)
 - **Password**: `Admin@Kovai2026`
 
 *(Password is securely hashed with `bcryptjs` in the `admins` MongoDB collection).*

@@ -76,17 +76,17 @@ async function seed() {
   console.log("✅ Connected to MongoDB Atlas.");
 
   // 1. Seed Admin User
-  const existingAdmin = await Admin.findOne({ email: "admin@kovaisafetynets.com" });
+  const existingAdmin = await Admin.findOne({ email: "admin@kovaisafetynets.in" });
   if (!existingAdmin) {
     const passwordHash = await bcrypt.hash("Admin@Kovai2026", 10);
     await Admin.create({
-      email: "admin@kovaisafetynets.com",
+      email: "admin@kovaisafetynets.in",
       passwordHash,
       createdAt: new Date(),
     });
-    console.log("✅ Seeded Admin User: admin@kovaisafetynets.com / Admin@Kovai2026");
+    console.log("✅ Seeded Admin User: admin@kovaisafetynets.in / Admin@Kovai2026");
   } else {
-    console.log("ℹ️ Admin user admin@kovaisafetynets.com already exists.");
+    console.log("ℹ️ Admin user already exists in database.");
   }
 
   // 2. Seed Blog Posts

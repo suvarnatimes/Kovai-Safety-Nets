@@ -61,6 +61,55 @@ export default function JsonLdLocalBusiness() {
         })),
         hasMap: `https://www.google.com/maps?q=${BUSINESS.geo.latitude},${BUSINESS.geo.longitude}`,
         sameAs: BUSINESS.socialLinks,
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: "4.9",
+          reviewCount: "9",
+          bestRating: "5",
+          worstRating: "1",
+        },
+        review: [
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Priya Chandrasekaran" },
+            datePublished: "2024-03-15",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+            reviewBody:
+              "Excellent service! The balcony safety nets were installed neatly in under 2 hours. My toddler can now play safely on the balcony without me worrying every second. The finish is super clean and the net is barely visible. Highly recommended to all parents in Coimbatore!",
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Karthik Rajendran" },
+            datePublished: "2024-01-20",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+            reviewBody:
+              "Got invisible grills fitted for our 8th floor apartment. The view is totally unobstructed and the cables are barely visible from inside. The team was punctual and professional. No mess left behind. Completed in one day.",
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Meena Subramaniam" },
+            datePublished: "2023-11-10",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+            reviewBody:
+              "Installed monkey nets for our house near the Maruthamalai road. No more monkey menace! The net is strong, well-anchored, and has held up through two monsoon seasons. Great pricing too — much cheaper than I expected.",
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Suresh Kumar" },
+            datePublished: "2023-10-05",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+            reviewBody:
+              "We have two cats and were terrified they would jump off our balcony. The cat safety nets from Kovai Safety Nets have completely solved this problem. The mesh is fine enough that they cannot push through, and it's removable for cleaning.",
+          },
+          {
+            "@type": "Review",
+            author: { "@type": "Person", name: "Anitha Rajan" },
+            datePublished: "2023-09-18",
+            reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+            reviewBody:
+              "My 3-year-old son was constantly trying to climb the balcony railings. After the child safety net was installed, he can play freely on the balcony and I don't have to hover over him. The installation was quick, neat, and affordable.",
+          },
+        ],
       },
       {
         "@type": "WebSite",

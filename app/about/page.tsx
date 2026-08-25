@@ -79,6 +79,7 @@ export default function AboutPage() {
                 alt="Happy child playing safely on a balcony with Kovai Safety Nets installation"
                 width={600}
                 height={420}
+                sizes="(max-width: 768px) 100vw, 600px"
                 className="object-cover w-full h-96"
                 loading="lazy"
               />
