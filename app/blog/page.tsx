@@ -15,40 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/blog/` },
 };
 
-const DEFAULT_BLOG_POSTS = [
-  {
-    _id: "post-1",
-    slug: "balcony-safety-net-vs-invisible-grill-coimbatore",
-    title: "Balcony Safety Net vs Invisible Grill in Coimbatore: Which is Best for Your Apartment?",
-    content:
-      "Comparing nylon balcony safety nets vs SS 316 invisible grills for Coimbatore apartments. Find the right choice for cost, aesthetics, child safety, and high-floor wind durability.",
-    createdAt: "2024-03-20",
-  },
-  {
-    _id: "post-2",
-    slug: "is-balcony-safety-net-safe-for-cats",
-    title: "Is a Balcony Safety Net Safe for Cats? Complete Feline Balcony Protection Guide",
-    content:
-      "Discover why HDPE nylon safety nets are 100% safe for cats and kittens in Coimbatore high-rises. Learn about mesh sizes, claw resistance, and full-enclosure setups.",
-    createdAt: "2024-03-10",
-  },
-  {
-    _id: "post-3",
-    slug: "how-much-does-apartment-wide-safety-netting-cost-housing-society",
-    title: "How Much Does Apartment-Wide Safety Netting Cost for a Housing Society in Coimbatore?",
-    content:
-      "A complete budgeting guide for Coimbatore housing societies and RWAs planning complex-wide safety netting for balconies, ducts, staircases, and open terraces.",
-    createdAt: "2024-02-28",
-  },
-  {
-    _id: "post-4",
-    slug: "how-to-protect-balcony-from-monkeys-in-coimbatore",
-    title: "How to Protect Your Balcony from Monkeys in Coimbatore: Hillside Suburbs Guide",
-    content:
-      "Effective, humane solutions to stop monkey troops invading your balcony and kitchen in Coimbatore hillside localities like Vadavalli, Kovaipudur, and Maruthamalai.",
-    createdAt: "2024-02-15",
-  },
-];
+import { BLOG_POSTS } from "@/lib/blog-data";
 
 export default async function BlogIndexPage() {
   let dbPosts: any[] = [];
@@ -62,7 +29,8 @@ export default async function BlogIndexPage() {
     console.error("Blog DB fetch fallback triggered:", err);
   }
 
-  const postsToRender = dbPosts.length > 0 ? dbPosts : DEFAULT_BLOG_POSTS;
+  // Use database posts if available, or fall back to the comprehensive BLOG_POSTS
+  const postsToRender = dbPosts.length > 0 ? dbPosts : BLOG_POSTS;
 
   return (
     <>
@@ -97,13 +65,13 @@ export default async function BlogIndexPage() {
 
               return (
                 <article
-                  key={post._id.toString()}
+                  key={post._id ? post._id.toString() : post.slug}
                   className="glass-card-light group flex flex-col p-6 rounded-[24px] overflow-hidden"
                 >
                   {post.coverImageUrl && (
                     <div className="aspect-[16/9] w-full mb-4 rounded-xl overflow-hidden bg-slate-100">
                       <img
-                        src={optimizeCloudinaryUrl(post.coverImageUrl, { width: 700 })}
+                        src={post.coverImageUrl.startsWith("/") ? post.coverImageUrl : optimizeCloudinaryUrl(post.coverImageUrl, { width: 700 })}
                         alt={post.title}
                         loading="lazy"
                         decoding="async"
@@ -112,9 +80,12 @@ export default async function BlogIndexPage() {
                     </div>
                   )}
 
-                  <div className="flex items-center gap-2 mb-3">
-                    <span className="pill-badge-light text-xs" style={{ color: "var(--accent)" }}>
-                      Safety Guide
+                  <div className="flex items-center justify-between gap-2 mb-3">
+                    <span className="pill-badge-light text-xs font-semibold" style={{ color: "var(--accent)" }}>
+                      {post.category || "Safety Guide"}
+                    </span>
+                    <span className="text-slate-400 text-xs font-medium">
+                      {post.readTime || "5 min read"}
                     </span>
                   </div>
 
