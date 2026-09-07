@@ -12,10 +12,23 @@ import GalleryClient from "@/components/ui/GalleryClient";
 export const revalidate = 60; // Cache page for 60 seconds (ISR with instant revalidation on update)
 
 export const metadata: Metadata = {
-  title: "Safety Nets Gallery – Kovai Safety Nets Coimbatore",
+  title: "Safety Nets Installation Gallery | Real Work Photos in Coimbatore",
   description:
-    "Browse our gallery of safety net installations in Coimbatore — balcony nets, invisible grills, pet nets, staircase nets, and more.",
+    "View our recent safety net installations across Coimbatore: Balcony safety nets, anti-bird pigeon nets, SS 316 invisible grills, staircase nets & sports netting.",
+  keywords: [
+    "safety nets photos Coimbatore",
+    "balcony net installation gallery",
+    "invisible grills photos Coimbatore",
+    "pigeon nets images Coimbatore",
+    "safety net installation work Coimbatore",
+  ],
   alternates: { canonical: `${SITE_URL}/gallery/` },
+  openGraph: {
+    title: "Safety Net Installations Gallery | Kovai Safety Nets Coimbatore",
+    description:
+      "Browse real installation photos of balcony nets, invisible grills, pigeon nets, and pet protection in Coimbatore.",
+    url: `${SITE_URL}/gallery/`,
+  },
 };
 
 export default async function GalleryPage() {

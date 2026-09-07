@@ -8,25 +8,68 @@ import LeadForm from "@/components/ui/LeadForm";
 import HeroCarousel from "@/components/ui/HeroCarousel";
 
 export const metadata: Metadata = {
-  title: "Safety Nets in Coimbatore | Kovai Safety Nets | 7708414857",
+  title: "Safety Nets in Coimbatore | Balcony, Pigeon Nets & Invisible Grills | 7708414857",
   description:
-    "Professional safety net installation in Coimbatore since 2015. Balcony safety nets, invisible grills, pet & child nets. Free quote: 7708414857.",
+    "Top-rated safety net installation in Coimbatore since 2015. Balcony safety nets, pigeon exclusion nets, SS invisible grills, child & pet fall protection across 14+ Coimbatore areas. Free site visit: 7708414857.",
+  keywords: [
+    "safety nets Coimbatore",
+    "balcony safety nets Coimbatore",
+    "pigeon safety nets Coimbatore",
+    "invisible grills Coimbatore",
+    "anti bird nets Coimbatore",
+    "child safety nets Coimbatore",
+    "pet safety nets Coimbatore",
+    "safety net installation near me",
+  ],
   alternates: { canonical: `${SITE_URL}/` },
   openGraph: {
-    title: "Safety Nets in Coimbatore | Kovai Safety Nets",
+    title: "Safety Nets in Coimbatore | Balcony & Pigeon Nets | Kovai Safety Nets",
     description:
-      "Professional safety net installation in Coimbatore. Balcony nets, invisible grills, pet & child nets. Call 7708414857.",
+      "Professional safety net installation in Coimbatore. Balcony nets, pigeon nets, invisible grills, pet & child nets. Same-day inspection & 5-year warranty. Call 7708414857.",
     url: `${SITE_URL}/`,
   },
 };
 
 const TRUST_SIGNALS = [
-  { icon: "🏠", value: "2,000+", label: "Homes Protected" },
+  { icon: "🏠", value: "2,500+", label: "Homes Protected" },
   { icon: "⭐", value: "4.9/5", label: "Customer Rating" },
   { icon: "📅", value: "10+ Years", label: "Experience" },
-  { icon: "🔧", value: "Same Day", label: "Site Visit" },
-  { icon: "🛡️", value: "1 Year", label: "Installation Warranty" },
-  { icon: "📍", value: "11 Areas", label: "Across Coimbatore" },
+  { icon: "🔧", value: "Same Day", label: "Site Inspection" },
+  { icon: "🛡️", value: "5 Years", label: "UV Net Warranty" },
+  { icon: "📍", value: "14 Areas", label: "Across Coimbatore" },
+];
+
+const HOME_FAQS = [
+  {
+    question: "Which safety nets are most needed for apartments in Coimbatore?",
+    answer:
+      "Balcony safety nets and pigeon protection nets are the two most frequently installed solutions across Coimbatore apartments (especially in Peelamedu, Saravanampatti, RS Puram, and Gandhipuram). They prevent accidental child and pet falls while eliminating bird nesting, health risks, and acidic droppings.",
+  },
+  {
+    question: "What is the cost of safety net installation in Coimbatore?",
+    answer:
+      "Safety net installation in Coimbatore starts from ₹18 to ₹35 per square foot for high-density UV-stabilised nylon and HDPE nets. Marine-grade SS 316 invisible grills range from ₹120 to ₹180 per sq. ft. We provide 100% free site inspection and instant quotation across all Coimbatore areas.",
+  },
+  {
+    question: "Do you provide same-day installation across Coimbatore?",
+    answer:
+      "Yes! We offer same-day inspection and fast installation across Coimbatore, including RS Puram, Gandhipuram, Saibaba Colony, Peelamedu, Singanallur, Vadavalli, Saravanampatti, Thudiyalur, Ganapathy, Ramanathapuram, Kuniyamuthur, Kovaipudur, Sulur, and Pollachi. Call 7708414857 for immediate booking.",
+  },
+  {
+    question: "Will safety net installation damage my balcony tiles or building paint?",
+    answer:
+      "No. Our experienced technicians use specialized diamond-tip concrete bits and anchor only into structural concrete beams and slab edges. We never drill directly into balcony wall tiles, preventing cracks, and every anchor is sealed with weatherproof silicone.",
+  },
+  {
+    question: "What warranty is provided on safety nets in Coimbatore?",
+    answer:
+      "We provide a 1-year installation workmanship warranty and a 3 to 5-year manufacturer warranty against UV degradation, tearing, and weather fading. Our marine-grade SS 316 invisible grills come with a 5-year structural warranty.",
+  },
+  {
+    question: "How do invisible grills compare to traditional safety nets?",
+    answer:
+      "Invisible grills use high-tensile 316 marine-grade stainless steel cables with an ultra-thin 2mm–3mm profile, offering an unobstructed panoramic view of the Western Ghats while meeting strict child safety standards. Nylon safety nets offer a lightweight, flexible, and budget-friendly enclosure that also keeps out pigeons and pests.",
+  },
 ];
 
 const TESTIMONIALS = [
@@ -532,11 +575,71 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+          <div className="text-center mt-8">
+            <Link
+              href="/locations/"
+              prefetch={true}
+              className="inline-flex items-center gap-2 text-xs font-bold text-orange-600 hover:text-orange-700 transition-colors"
+            >
+              Explore All 14+ Coimbatore Coverage Areas &amp; Landmarks →
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* ─── SECTION 8: LEAD FORM (DARK MODE) ─── */}
+      {/* ─── SECTION 8: FREQUENTLY ASKED QUESTIONS (LIGHT MODE) ─── */}
+      <section data-theme="light" className="section-light py-20 border-t border-black/5" aria-labelledby="home-faq-heading">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <div className="pill-badge-light inline-flex mb-4">FAQ</div>
+            <h2 id="home-faq-heading" className="headline-section" style={{ color: "var(--light-text-primary)" }}>
+              Frequently Asked Questions
+            </h2>
+            <p className="text-sm mt-3 max-w-xl mx-auto" style={{ color: "var(--light-text-secondary)" }}>
+              Have questions about safety net installations in Coimbatore? Here are answers to our most common customer inquiries.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            {HOME_FAQS.map((faq, idx) => (
+              <details
+                key={idx}
+                className="glass-card-light rounded-2xl p-6 transition-all duration-300 group cursor-pointer"
+              >
+                <summary className="font-bold text-base md:text-lg flex justify-between items-center list-none select-none" style={{ color: "var(--light-text-primary)" }}>
+                  <span>{faq.question}</span>
+                  <span className="text-orange-500 font-bold text-xl ml-4 transition-transform group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+                <p className="mt-4 text-sm md:text-base leading-relaxed text-slate-600 pt-3 border-t border-black/5">
+                  {faq.answer}
+                </p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ─── SECTION 9: LEAD FORM (DARK MODE) ─── */}
       <section data-theme="dark" className="section-dark py-20 md:py-24" aria-labelledby="lead-form-heading">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: HOME_FAQS.map((faq) => ({
+                "@type": "Question",
+                name: faq.question,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: faq.answer,
+                },
+              })),
+            }),
+          }}
+        />
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="glass-card-dark p-8 md:p-12">
             <LeadForm

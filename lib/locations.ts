@@ -119,6 +119,50 @@ export const LOCATIONS: Location[] = [
     metaDescription:
       "Balcony safety nets, invisible grills & child safety nets in Sulur, Coimbatore. Fast installation, free quote & warranty. Call 7708414857.",
   },
+  {
+    slug: "thudiyalur",
+    name: "Thudiyalur",
+    district: "Coimbatore",
+    description:
+      "Thudiyalur is a bustling residential and commercial gateway in northern Coimbatore along the Mettupalayam Highway (NH 181), encompassing NGGO Colony, Vellakinar, and Koundampalayam borders. As one of Coimbatore's fastest-growing residential belts with numerous modern multi-storey apartments and gated townships, residents face significant pigeon nesting in utility balconies and require child-safe balcony enclosures. Kovai Safety Nets provides same-day inspections, high-tensile balcony safety nets, pigeon exclusion netting, and stainless steel invisible grills throughout Thudiyalur.",
+    landmarks: ["Mettupalayam Highway", "NGGO Colony", "Vellakinar Junction", "Thudiyalur Market"],
+    metaTitle: "Safety Nets in Thudiyalur Coimbatore | Balcony & Pigeon Nets",
+    metaDescription:
+      "Professional safety net installation in Thudiyalur, Coimbatore. Balcony safety nets, pigeon exclusion nets & invisible grills. Same-day visit: 7708414857.",
+  },
+  {
+    slug: "ganapathy",
+    name: "Ganapathy",
+    district: "Coimbatore",
+    description:
+      "Ganapathy is an established, high-density residential and commercial center in central-northeast Coimbatore, bordered by Sathy Road, Maniyakarampalayam, and Athipalayam Road. Featuring numerous multi-level apartment buildings, individual family homes, and commercial complexes, Ganapathy homes require bird protection nets for balconies and building duct shafts, as well as toddler fall-prevention netting for staircases and balconies. Kovai Safety Nets offers certified, UV-stabilized safety net installations with a 5-year warranty across Ganapathy.",
+    landmarks: ["Sathy Road", "Ganapathy Bus Stand", "Maniyakarampalayam", "Textool Flyover"],
+    metaTitle: "Safety Nets in Ganapathy Coimbatore | Balcony & Bird Nets",
+    metaDescription:
+      "Expert safety net installation in Ganapathy, Coimbatore. Pigeon protection nets, balcony safety nets & invisible grills. Free quote: 7708414857.",
+  },
+  {
+    slug: "ramanathapuram",
+    name: "Ramanathapuram",
+    district: "Coimbatore",
+    description:
+      "Ramanathapuram is a prime residential, healthcare, and educational locality along Trichy Road in central Coimbatore, adjoining Sungam, Puliyakulam, and 80 Feet Road. Known for premium residential high-rises, multi-floor gated communities, and doctor/professional residences, Ramanathapuram properties require modern SS 316 invisible grills that maintain panoramic Western Ghats vistas while providing rigorous child and pet fall safety. Kovai Safety Nets provides top-grade invisible grills, anti-pigeon netting, and balcony safety nets in Ramanathapuram.",
+    landmarks: ["Trichy Road", "Sungam Circle", "80 Feet Road", "Ramanathapuram Signal"],
+    metaTitle: "Safety Nets Ramanathapuram Coimbatore | Invisible Grills & Nets",
+    metaDescription:
+      "Premium safety nets & invisible grills in Ramanathapuram, Coimbatore. Balcony nets, pigeon nets & child safety proofing. Call 7708414857.",
+  },
+  {
+    slug: "kuniyamuthur",
+    name: "Kuniyamuthur",
+    district: "Coimbatore",
+    description:
+      "Kuniyamuthur is a rapidly developing residential neighborhood situated on the Palakkad Main Road (NH 544) corridor in southwest Coimbatore, close to Sundarapuram, Kovaipudur, and Krishna College. Comprising sprawling residential layouts, multi-storey apartment communities, and independent villas, Kuniyamuthur residences require durable balcony nets, anti-bird netting, and coconut drop safety nets for tree-surrounded properties. Kovai Safety Nets delivers prompt measurement visits and warranty-backed installations throughout Kuniyamuthur.",
+    landmarks: ["Palakkad Main Road", "Sundarapuram Link", "Krishna College Road", "Kuniyamuthur Junction"],
+    metaTitle: "Safety Nets Kuniyamuthur Coimbatore | Balcony & Pet Nets",
+    metaDescription:
+      "Safety net installation in Kuniyamuthur, Coimbatore along Palakkad Road. Balcony nets, pigeon nets, coconut tree nets & grills. Free quote: 7708414857.",
+  },
 ];
 
 export function getLocationBySlug(slug: string): Location | undefined {

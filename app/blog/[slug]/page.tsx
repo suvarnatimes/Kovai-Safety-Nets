@@ -94,7 +94,7 @@ export async function generateMetadata({
   let title = staticPost?.metaTitle || `${staticPost?.title || "Safety Guide"} | Kovai Safety Nets Blog`;
   let description = staticPost?.metaDescription || staticPost?.excerpt || "Expert safety netting tips from Kovai Safety Nets Coimbatore.";
   let coverImageUrl = staticPost?.coverImageUrl || undefined;
-  let keywords = staticPost?.keywords || ["safety nets Coimbatore", "balcony safety nets"];
+  const keywords = staticPost?.keywords || ["safety nets Coimbatore", "balcony safety nets"];
 
   try {
     await connectToDatabase();

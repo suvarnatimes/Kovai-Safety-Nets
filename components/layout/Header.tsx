@@ -11,10 +11,6 @@ export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [headerTheme, setHeaderTheme] = useState<"dark" | "light">("dark");
 
-  if (pathname && pathname.startsWith("/admin")) {
-    return null;
-  }
-
   // Update theme based on visible section
   useEffect(() => {
     let ticking = false;
@@ -52,6 +48,7 @@ export default function Header() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/about/", label: "About Us" },
+    { href: "/locations/", label: "Locations" },
     { href: "/gallery/", label: "Gallery" },
     { href: "/testimonials/", label: "Reviews" },
     { href: "/contact/", label: "Contact" },
@@ -66,6 +63,10 @@ export default function Header() {
     },
     [pathname]
   );
+
+  if (pathname && pathname.startsWith("/admin")) {
+    return null;
+  }
 
   return (
     <header className="sticky top-4 z-50 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-3">
@@ -166,6 +167,15 @@ export default function Header() {
                     </Link>
                   );
                 })}
+                <div className="pt-1.5 mt-1 border-t border-white/10 text-center">
+                  <Link
+                    href="/services/"
+                    prefetch={true}
+                    className="text-[11px] font-bold text-orange-500 hover:text-orange-400 block py-1 transition-colors"
+                  >
+                    View All 13 Services →
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
@@ -266,6 +276,16 @@ export default function Header() {
                     </Link>
                   );
                 })}
+              </div>
+              <div className="mt-2 text-center">
+                <Link
+                  href="/services/"
+                  prefetch={true}
+                  onClick={() => setMobileOpen(false)}
+                  className="text-xs font-bold text-orange-500 hover:underline inline-block py-1"
+                >
+                  View All 13 Services →
+                </Link>
               </div>
             </div>
             <div className="pt-2 flex gap-2">

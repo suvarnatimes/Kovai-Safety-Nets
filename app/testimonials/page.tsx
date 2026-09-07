@@ -4,10 +4,22 @@ import { SITE_URL, PHONE_URL, WHATSAPP_URL, BUSINESS } from "@/lib/constants";
 import BreadcrumbNav from "@/components/ui/BreadcrumbNav";
 
 export const metadata: Metadata = {
-  title: "Customer Reviews | Kovai Safety Nets Coimbatore",
+  title: "Customer Reviews & Ratings | Kovai Safety Nets Coimbatore (4.9/5 Stars)",
   description:
-    "Read real customer reviews for Kovai Safety Nets in Coimbatore. 4.9/5 rating for balcony nets, invisible grills & pet safety nets. Call 7708414857.",
+    "Read real customer reviews for Kovai Safety Nets in Coimbatore. 4.9/5 rating across 2,500+ balcony safety net, pigeon net, and invisible grill installations. Call 7708414857.",
+  keywords: [
+    "safety nets reviews Coimbatore",
+    "Kovai Safety Nets customer feedback",
+    "best safety net installation review Coimbatore",
+    "balcony net reviews Kovai",
+  ],
   alternates: { canonical: `${SITE_URL}/testimonials/` },
+  openGraph: {
+    title: "Customer Reviews (4.9/5 Stars) | Kovai Safety Nets Coimbatore",
+    description:
+      "See what Coimbatore residents say about our balcony safety nets, invisible grills, and pigeon protection services.",
+    url: `${SITE_URL}/testimonials/`,
+  },
 };
 
 const TESTIMONIALS = [

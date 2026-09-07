@@ -100,13 +100,108 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/balcony-safety-nets.webp",
     icon: "🏠",
-    metaTitle: "Balcony Safety Nets Coimbatore | Kovai Safety Nets",
+    metaTitle: "Balcony Safety Nets in Coimbatore | Child & Pet Fall Protection | 7708414857",
     metaDescription:
-      "Expert balcony safety net installation in Coimbatore. UV-stabilised nylon nets for child & pet fall protection. Free quote: 7708414857.",
+      "Certified balcony safety net installation in Coimbatore. UV-stabilised nylon nets for child, pet & elderly fall prevention. Free measurement & 5-year warranty. Call 7708414857.",
     keywords: [
       "balcony safety nets Coimbatore",
-      "balcony net installation",
+      "balcony net installation Coimbatore",
       "safety nets for balcony",
+      "child balcony safety nets Coimbatore",
+      "apartment balcony netting Kovai",
+      "balcony safety net price per sq ft Coimbatore",
+    ],
+  },
+  {
+    slug: "pigeon-safety-nets",
+    title: "Pigeon Safety Nets",
+    shortTitle: "Pigeon Nets",
+    tagline: "Protect your balconies, AC units & windows from bird nuisance",
+    description:
+      "Professional pigeon safety net installation in Coimbatore. UV-stabilised transparent copolymer nets to permanently exclude pigeons and birds from apartment balconies and ducts.",
+    longDescription:
+      "Pigeons roosting on apartment balconies, AC outdoor compressors, and window ledges are one of the most frustrating hygiene and health hazards for Coimbatore residents. Pigeon droppings carry harmful pathogens like histoplasmosis and psittacosis, while acidic droppings cause permanent paint and masonry discoloration. Kovai Safety Nets provides professional, zero-damage pigeon safety net installations across Coimbatore. Our UV-stabilised copolymer nylon nets are virtually invisible, humane (100% bird-safe), weather-resistant, and installed with stainless steel anchor hooks that do not crack your tiles or plaster. Keep your home hygienic, odor-free, and bird-nuisance free with our guaranteed solutions.",
+    benefits: [
+      "100% permanent pigeon & bird exclusion without harming birds",
+      "UV-stabilised transparent copolymer mesh — completely unobtrusive view",
+      "Eliminates respiratory allergens, pigeon mites, and unpleasant droppings",
+      "Marine-grade SS 304 anchor hooks — zero rust or wall damage",
+      "Protects AC outdoor units, balconies, and duct shafts from nesting",
+      "Withstands harsh Coimbatore sun and heavy monsoon downpours",
+      "5-Year UV Manufacturer Warranty & Free Same-Day Site Inspection",
+    ],
+    materials: [
+      {
+        name: "Garware UV-Stabilised Copolymer Net",
+        detail: "0.8mm to 1.2mm thickness, 25mm to 30mm square mesh, translucent/black",
+      },
+      {
+        name: "SS 304 Grade Eye Hooks",
+        detail: "Corrosion-proof anchor fixtures with heavy-duty nylon rawl plugs",
+      },
+      {
+        name: "4mm Braided Border Rope",
+        detail: "UV-coated nylon border rope for taut perimeter tension",
+      },
+    ],
+    installationSteps: [
+      {
+        step: "Balcony & Opening Survey",
+        detail: "Precise dimension measurement and identification of bird roosting points.",
+      },
+      {
+        step: "Perimeter Anchor Fitting",
+        detail: "Drilling precision anchor holes every 12 inches using concrete bits with zero tile cracking.",
+      },
+      {
+        step: "Custom Mesh Lacing",
+        detail: "Cutting net to exact dimensions and threading through high-tension border rope.",
+      },
+      {
+        step: "Tensioning & Finishing",
+        detail: "Securing net tautly so no bird entry gap remains, leaving balcony spotless.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Why are pigeon safety nets essential in Coimbatore apartments?",
+        answer:
+          "Coimbatore's rapid high-rise growth in areas like Gandhipuram, Peelamedu, and RS Puram has driven pigeons to nest on apartment balconies. Pigeon droppings harbor fungal spores (histoplasmosis) and bird mites, making exclusion nets essential for family health and hygiene.",
+      },
+      {
+        question: "Does the pigeon net block sunlight or mountain views?",
+        answer:
+          "No. Our copolymer nylon nets feature fine translucent mesh that is virtually invisible from 5 meters away, allowing 100% natural breeze and sunlight into your home.",
+      },
+      {
+        question: "How long do pigeon safety nets last in Coimbatore weather?",
+        answer:
+          "Our UV-stabilised nets are rated for 5+ years of outdoor exposure without becoming brittle, sun-bleached, or tearing.",
+      },
+      {
+        question: "Will pigeon nets harm or trap the birds?",
+        answer:
+          "No. Our nets act as a gentle physical barrier that harmlessly redirects pigeons away from roosting ledges. It is 100% humane and eco-friendly.",
+      },
+      {
+        question: "What is the cost of pigeon safety net installation in Coimbatore?",
+        answer:
+          "Pricing typically ranges between ₹18 and ₹30 per square foot depending on balcony size and access height. We provide a free site inspection and instant quote across Coimbatore.",
+      },
+    ],
+    image: "/images/services/pigeon-safety-nets.webp",
+    icon: "🕊️",
+    metaTitle: "Pigeon Safety Nets in Coimbatore | Anti-Bird Balcony Nets | 7708414857",
+    metaDescription:
+      "Expert pigeon safety nets in Coimbatore for apartment balconies & AC units. UV-stabilised, translucent, 5-yr warranty. Free same-day visit. Call 7708414857.",
+    keywords: [
+      "pigeon safety nets Coimbatore",
+      "balcony pigeon nets Coimbatore",
+      "anti bird nets Coimbatore",
+      "bird netting services Coimbatore",
+      "pigeon control nets Kovai",
+      "pigeon spikes Coimbatore",
+      "bird protection nets for balcony",
     ],
   },
   {
@@ -850,13 +945,179 @@ export const SERVICES: Service[] = [
     ],
     image: "/images/services/cloth-hangers.webp",
     icon: "👕",
-    metaTitle: "Balcony Cloth Drying Hangers Coimbatore | Kovai Nets",
+    metaTitle: "Balcony Cloth Drying Hangers Coimbatore | Ceiling Hanger Fitting",
     metaDescription:
-      "Balcony cloth drying hanger installation in Coimbatore. Wall & ceiling mounted rust-proof pulley & pull-out hangers. Call 7708414857.",
+      "Balcony cloth drying hanger installation in Coimbatore. Wall & ceiling mounted rust-proof pulley & pull-out hangers for apartments. Call 7708414857.",
     keywords: [
       "cloth hangers Coimbatore",
-      "balcony cloth drying hanger",
-      "cloth drying stand installation",
+      "balcony cloth drying hanger Coimbatore",
+      "ceiling cloth hanger installation",
+      "pulley cloth hanger Coimbatore",
+    ],
+  },
+  {
+    slug: "coconut-tree-safety-nets",
+    title: "Coconut Tree Safety Nets",
+    shortTitle: "Coconut Tree Nets",
+    tagline: "Protect vehicles, pedestrians & property from falling coconuts",
+    description:
+      "Heavy-duty HDPE coconut tree safety nets installed under coconut palms in Coimbatore and Pollachi to catch falling coconuts and dry fronds before they hit the ground.",
+    longDescription:
+      "In regions like Coimbatore, Pollachi, Kovaipudur, and Anaimalai, coconut trees around residences, car porches, resorts, and gated villas pose serious hazards from suddenly falling mature coconuts and heavy fronds. A single falling coconut from 30+ feet can shatter car windshields, dent vehicle roofs, and cause life-threatening head trauma to pedestrians and children. Kovai Safety Nets engineers and installs heavy-duty, UV-stabilized coconut tree safety nets suspended beneath palm canopies. Our sloping suspension design guides falling nuts safely to the outer perimeter or collection pockets without damaging trees or property.",
+    benefits: [
+      "Prevents vehicle damage in car parking areas and driveways",
+      "Protects children, pets, pedestrians, and garden pathways from falling nuts",
+      "Heavy-duty high-tenacity HDPE braided twine with 200+ kg impact rating",
+      "Sloping perimeter tensioning system directs fallen nuts safely",
+      "UV-stabilized to withstand tropical sun and torrential rains for 5+ years",
+      "Tree-friendly non-invasive strapping — does not strangle palm trunks",
+      "Custom installation for residential compounds, farmhouses, and resorts",
+    ],
+    materials: [
+      {
+        name: "Braided HDPE Knotted Netting",
+        detail: "2.5mm to 3.5mm twine diameter, 50mm to 75mm diamond mesh, UV-treated",
+      },
+      {
+        name: "Galvanized / SS 304 Wire Rope",
+        detail: "High-tensile perimeter suspension cables with 500 kg breaking strength",
+      },
+      {
+        name: "Heavy-Duty Turnbuckles & D-Shackles",
+        detail: "Marine-grade tensioning hardware for high-altitude wind load resistance",
+      },
+    ],
+    installationSteps: [
+      {
+        step: "Canopy & Drop Zone Mapping",
+        detail: "Assessing tree height, fruit clusters, car parking, and pathways below.",
+      },
+      {
+        step: "Non-Invasive Anchor Fitting",
+        detail: "Mounting tree-safe trunk collars and perimeter wall or pole tension points.",
+      },
+      {
+        step: "Wire Cable Suspension",
+        detail: "Installing high-strength perimeter wire ropes with turnbuckles for tight tensioning.",
+      },
+      {
+        step: "Net Fitting & Drop Testing",
+        detail: "Lacing netting to wire frame with slope angle for gravity-assisted nut containment.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can coconut tree safety nets withstand the impact of a falling heavy coconut?",
+        answer:
+          "Yes. Our coconut tree nets are fabricated from 2.5mm to 3.5mm thick braided HDPE twines engineered to absorb impact energies exceeding 350 Joules — equivalent to multiple heavy coconuts dropping from 40 feet.",
+      },
+      {
+        question: "Does the net installation damage or strangle the coconut tree?",
+        answer:
+          "Absolutely not. We use tree-friendly padded brackets or non-invasive perimeter pole structures that allow the palm trunk to expand and grow naturally without constriction.",
+      },
+      {
+        question: "Which areas in and around Coimbatore need coconut tree nets most?",
+        answer:
+          "Properties in Pollachi, Kovaipudur, Perur, Vadavalli, Thudiyalur, and farm villas across the Anaimalai foothills frequently experience coconut falling hazards.",
+      },
+      {
+        question: "How often do coconut tree nets need maintenance?",
+        answer:
+          "Inspecting tension once a year (especially before the monsoon) is sufficient. We also offer scheduled cleaning and inspection visits across Coimbatore.",
+      },
+    ],
+    image: "/images/services/coconut-tree-safety-nets.webp",
+    icon: "🥥",
+    metaTitle: "Coconut Tree Safety Nets in Coimbatore & Pollachi | Kovai Nets",
+    metaDescription:
+      "Heavy-duty coconut tree safety nets in Coimbatore & Pollachi. Prevent car damage & pedestrian injuries from falling coconuts. 5-yr warranty. Call 7708414857.",
+    keywords: [
+      "coconut tree safety nets Coimbatore",
+      "coconut drop safety nets Pollachi",
+      "coconut net for car parking",
+      "anti coconut fall net",
+      "safety nets Pollachi Coimbatore",
+    ],
+  },
+  {
+    slug: "construction-safety-nets",
+    title: "Construction Safety Nets",
+    shortTitle: "Construction Nets",
+    tagline: "Heavy-duty fall protection and debris containment for building sites",
+    description:
+      "Certified construction safety nets, scaffolding fall arrest nets, and debris containment netting for commercial and residential high-rise projects across Coimbatore.",
+    longDescription:
+      "Worker fall accidents and falling debris pose tremendous risks on multi-storey construction sites across Coimbatore's rapid urban expansion. Kovai Safety Nets supplies and installs certified construction safety nets complying with IS 5175 / EN 1263-1 national safety standards. We provide personnel fall arrest safety nets (System S horizontal nets) and vertical perimeter debris containment netting for building scaffolding, elevator shafts, and external slab perimeters. Serving leading builders, contractors, and industrial plants across Coimbatore, Tirupur, and the western Tamil Nadu industrial corridor.",
+    benefits: [
+      "Meets IS 5175 and NBC Indian construction safety compliance standards",
+      "High-impact personnel fall arrest capability (tested up to 100 kg drop test from 6m)",
+      "Micro-mesh debris overlay prevents falling tools, bricks, and concrete fragments",
+      "UV-stabilized virgin HDPE / PP material engineered for rugged outdoor construction",
+      "Modular border rope design allows rapid repositioning as building floors advance",
+      "Safeguards workers, ground pedestrians, and surrounding properties",
+      "Available for purchase or full turnkey installation with testing certificates",
+    ],
+    materials: [
+      {
+        name: "IS 5175 Certified Polypropylene Net",
+        detail: "4mm to 6mm twine thickness, 100mm mesh, high energy-absorption capacity",
+      },
+      {
+        name: "Fine Debris Knitted Overlay",
+        detail: "High-density knitted HDPE with 50-70% shade factor to contain dust and debris",
+      },
+      {
+        name: "12mm Polyamide Border Rope",
+        detail: "High-tensile perimeter containment rope with 30 kN minimum breaking strength",
+      },
+    ],
+    installationSteps: [
+      {
+        step: "Structural Risk Assessment",
+        detail: "Identifying high-hazard working edges, floor openings, and building shafts.",
+      },
+      {
+        step: "Anchor Bracket & Cable Rigging",
+        detail: "Fixing heavy-duty steel safety brackets to structural concrete beams.",
+      },
+      {
+        step: "Horizontal & Vertical Net Spanning",
+        detail: "Suspending certified safety nets with tested locking carabiners and border ropes.",
+      },
+      {
+        step: "Drop Impact Clearance & Handover",
+        detail: "Verifying sag allowance, completing tension check, and issuing compliance certificate.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do your construction safety nets comply with Indian building standards?",
+        answer:
+          "Yes. Our personnel fall arrest nets and scaffolding safety nets strictly adhere to IS 5175:2014 and EN 1263-1 standards, accepted by safety inspectors, PMC consultants, and RERA projects.",
+      },
+      {
+        question: "What is the difference between personnel nets and debris nets?",
+        answer:
+          "Personnel fall arrest nets use heavy 4mm-6mm twines with 100mm mesh to catch falling workers, while debris nets feature fine knitted mesh to stop small tools, concrete dust, and bricks from dropping to ground level. We often supply dual-layer combination netting.",
+      },
+      {
+        question: "Can you handle large multi-storey residential projects in Coimbatore?",
+        answer:
+          "Yes. We have equipped commercial IT parks in Saravanampatti, university buildings in Peelamedu, and multi-tower residential townships across Coimbatore and Tirupur.",
+      },
+    ],
+    image: "/images/services/industrial-safety-nets.webp",
+    icon: "🏗️",
+    metaTitle: "Construction Safety Nets in Coimbatore | Scaffolding & Debris Nets",
+    metaDescription:
+      "IS 5175 certified construction safety nets in Coimbatore. Personnel fall arrest nets & debris containment for high-rise buildings. Call 7708414857.",
+    keywords: [
+      "construction safety nets Coimbatore",
+      "scaffolding safety nets Coimbatore",
+      "debris containment nets",
+      "industrial safety nets Coimbatore",
+      "building fall protection nets",
     ],
   },
 ];

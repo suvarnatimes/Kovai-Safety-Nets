@@ -2,12 +2,12 @@ export const BUSINESS = {
   name: "Kovai Safety Nets",
   legalName: "Kovai Safety Nets",
   description:
-    "Professional safety net installation services in Coimbatore. We install balcony safety nets, invisible grills, staircase nets, pet nets, child safety nets, and more.",
+    "Leading safety net installation services in Coimbatore, Tamil Nadu. Specializing in pigeon safety nets, balcony safety nets, SS 316 invisible grills, child fall protection, pet safety nets, coconut tree nets, and sports nets with same-day site visits & 5-year warranty.",
   phone: "7708414857",
   phoneE164: "+917708414857",
   whatsappNumber: "917708414857",
   whatsappMessage:
-    "Hi! I'm interested in your safety net installation services. Please share more details.",
+    "Hi! I'm interested in your safety net installation services in Coimbatore. Please share a free quotation.",
   email: "kovaisafetynets@gmail.com",
   address: {
     streetAddress: "Coimbatore",
@@ -38,6 +38,10 @@ export const BUSINESS = {
     "Vadavalli",
     "Saravanampatti",
     "Kovaipudur",
+    "Thudiyalur",
+    "Ganapathy",
+    "Ramanathapuram",
+    "Kuniyamuthur",
     "Pollachi",
     "Sulur",
   ],

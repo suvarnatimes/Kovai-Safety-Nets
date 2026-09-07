@@ -1,4 +1,5 @@
 import { BUSINESS, SITE_URL } from "@/lib/constants";
+import { SERVICES } from "@/lib/services";
 
 export default function JsonLdLocalBusiness() {
   const schema = {
@@ -20,6 +21,8 @@ export default function JsonLdLocalBusiness() {
         description: BUSINESS.description,
         telephone: BUSINESS.phoneE164,
         email: BUSINESS.email,
+        currenciesAccepted: "INR",
+        paymentAccepted: "Cash, UPI, Google Pay, PhonePe, Net Banking, Credit Card",
         address: {
           "@type": "PostalAddress",
           streetAddress: BUSINESS.address.streetAddress,
@@ -57,8 +60,36 @@ export default function JsonLdLocalBusiness() {
         priceRange: BUSINESS.priceRange,
         areaServed: BUSINESS.areaServed.map((area) => ({
           "@type": "City",
-          name: area,
+          name: `${area}, Tamil Nadu`,
         })),
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Safety Net Installation Services in Coimbatore",
+          itemListElement: SERVICES.map((service, index) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: `${service.title} in Coimbatore`,
+              description: service.description,
+              url: `${SITE_URL}/services/${service.slug}/`,
+              image: `${SITE_URL}${service.image}`,
+            },
+            position: index + 1,
+          })),
+        },
+        knowsAbout: [
+          "Pigeon Safety Nets",
+          "Balcony Safety Netting",
+          "Stainless Steel Invisible Grills",
+          "Child Safety Netting",
+          "Pet Safety Netting",
+          "Monkey Protection Nets",
+          "Coconut Tree Safety Nets",
+          "Cricket Practice Turf Nets",
+          "Duct Area Safety Nets",
+          "Construction Fall Arrest Nets",
+          "Balcony Cloth Drying Hangers",
+        ],
         hasMap: `https://www.google.com/maps?q=${BUSINESS.geo.latitude},${BUSINESS.geo.longitude}`,
         sameAs: BUSINESS.socialLinks,
         aggregateRating: {

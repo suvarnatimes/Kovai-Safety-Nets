@@ -4,10 +4,23 @@ import LeadForm from "@/components/ui/LeadForm";
 import BreadcrumbNav from "@/components/ui/BreadcrumbNav";
 
 export const metadata: Metadata = {
-  title: "Contact Kovai Safety Nets – Coimbatore | 7708414857",
+  title: "Contact Kovai Safety Nets – Free Inspection & Quote Coimbatore | 7708414857",
   description:
-    "Contact Kovai Safety Nets in Coimbatore for safety net installation. Call 7708414857, WhatsApp, or fill the enquiry form. Free site visit in 24 hours.",
+    "Contact Kovai Safety Nets in Coimbatore for same-day site inspection & free quote. Balcony safety nets, pigeon nets, invisible grills. Call 7708414857 or WhatsApp.",
+  keywords: [
+    "contact safety nets Coimbatore",
+    "safety net dealers phone number Coimbatore",
+    "balcony net installation contact Coimbatore",
+    "Kovai Safety Nets phone number",
+    "safety net free quote Coimbatore",
+  ],
   alternates: { canonical: `${SITE_URL}/contact/` },
+  openGraph: {
+    title: "Contact Kovai Safety Nets – Coimbatore | 7708414857",
+    description:
+      "Get a free on-site measurement & instant quote for safety nets in Coimbatore. Call 7708414857.",
+    url: `${SITE_URL}/contact/`,
+  },
 };
 
 export default function ContactPage() {

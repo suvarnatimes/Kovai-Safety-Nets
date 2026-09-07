@@ -5,19 +5,46 @@ import LeadForm from "@/components/ui/LeadForm";
 import BreadcrumbNav from "@/components/ui/BreadcrumbNav";
 
 export const metadata: Metadata = {
-  title: "About Us – Kovai Safety Nets Coimbatore",
+  title: "About Us – Trusted Safety Net Company in Coimbatore | Kovai Safety Nets",
   description:
-    "Learn about Kovai Safety Nets — Coimbatore's trusted safety net installer since 2015. Our story, team, values, and commitment to safety.",
+    "Learn about Kovai Safety Nets — Coimbatore's premier safety net installer since 2015. 2,500+ apartments protected, certified technicians, and 5-year warranty across Coimbatore, Tamil Nadu.",
+  keywords: [
+    "about Kovai Safety Nets",
+    "safety net company Coimbatore",
+    "safety net dealers in Coimbatore",
+    "safety net installation experts",
+  ],
   alternates: { canonical: `${SITE_URL}/about/` },
   openGraph: {
     title: "About Kovai Safety Nets – Coimbatore's Trusted Safety Net Company",
+    description:
+      "2,500+ homes protected across Coimbatore. Learn about our certified safety netting solutions, materials, and 5-year warranty.",
     url: `${SITE_URL}/about/`,
   },
 };
 
 export default function AboutPage() {
+  const aboutSchema = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: "About Kovai Safety Nets",
+    url: `${SITE_URL}/about/`,
+    mainEntity: {
+      "@type": "LocalBusiness",
+      name: BUSINESS.name,
+      foundingDate: "2015",
+      description: BUSINESS.description,
+      telephone: BUSINESS.phoneE164,
+      email: BUSINESS.email,
+    },
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutSchema) }}
+      />
       {/* Header Banner (DARK) */}
       <section data-theme="dark" className="section-dark relative overflow-hidden -mt-24 pt-32 md:pt-40 pb-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

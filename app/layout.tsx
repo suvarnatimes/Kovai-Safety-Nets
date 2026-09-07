@@ -11,35 +11,53 @@ import Providers from "@/components/Providers";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Kovai Safety Nets – Safety Net Installation in Coimbatore | 7708414857",
+    default: "Kovai Safety Nets – No.1 Safety Net Installation in Coimbatore | 7708414857",
     template: "%s | Kovai Safety Nets Coimbatore",
   },
   description:
-    "Professional safety net installation in Coimbatore. Balcony safety nets, invisible grills, pet nets, child nets, industrial nets & more. Call 7708414857 for a free quote.",
+    "Leading safety net installation in Coimbatore since 2015. Balcony safety nets, pigeon safety nets, SS 316 invisible grills, child & pet nets, monkey nets, and coconut tree nets across Coimbatore. Free site visit & 5-year warranty. Call 7708414857.",
   keywords: [
     "safety nets Coimbatore",
-    "balcony safety nets",
+    "balcony safety nets Coimbatore",
+    "pigeon safety nets Coimbatore",
     "invisible grills Coimbatore",
-    "pet safety nets",
-    "child safety nets",
-    "industrial safety nets",
+    "anti bird nets Coimbatore",
+    "pet safety nets Coimbatore",
+    "child safety nets Coimbatore",
+    "monkey safety nets Coimbatore",
+    "coconut tree safety nets Coimbatore",
+    "sports safety nets Coimbatore",
+    "construction safety nets Coimbatore",
+    "safety net installation near me",
+    "safety net dealers in Coimbatore",
+    "பால்கனி பாதுகாப்பு வலை",
+    "புறா பாதுகாப்பு வலை கோவை",
+    "பாதுகாப்பு வலைகள் கோயம்புத்தூர்",
+    "Kovai safety nets",
   ],
   authors: [{ name: "Kovai Safety Nets" }],
   creator: "Kovai Safety Nets",
   publisher: "Kovai Safety Nets",
+  classification: "Safety Net Installation & Home Protection Services",
   robots: {
     index: true,
     follow: true,
-    googleBot: { index: true, follow: true },
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: SITE_URL,
     siteName: BUSINESS.name,
-    title: "Kovai Safety Nets – Safety Net Installation in Coimbatore",
+    title: "Kovai Safety Nets – No.1 Safety Net Installation in Coimbatore",
     description:
-      "Professional safety net installation in Coimbatore. Balcony nets, invisible grills, pet & child nets. Call 7708414857.",
+      "Professional safety net installation in Coimbatore. Balcony nets, pigeon nets, invisible grills, child & pet fall protection. Free inspection & 5-year warranty. Call 7708414857.",
     images: [
       {
         url: `${SITE_URL}/images/og-image.webp`,
@@ -51,8 +69,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kovai Safety Nets – Safety Net Installation in Coimbatore",
-    description: "Professional safety net services in Coimbatore. Call 7708414857.",
+    title: "Kovai Safety Nets – No.1 Safety Net Installation in Coimbatore",
+    description:
+      "Professional safety net services in Coimbatore. Balcony safety nets, pigeon exclusion nets, invisible grills & more. Call 7708414857.",
     images: [`${SITE_URL}/images/og-image.webp`],
   },
   alternates: {
