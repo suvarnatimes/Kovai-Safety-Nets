@@ -150,9 +150,61 @@ export default function Footer() {
             </div>
           </div>
 
+          {/* Regional Network / Partner Associates */}
+          <div
+            className="mt-10 pt-6"
+            style={{
+              borderTop: "1px solid var(--dark-glass-border)",
+            }}
+          >
+            <h4
+              className="text-xs font-bold text-white mb-3 tracking-wider uppercase"
+              style={{ fontFamily: "var(--font-display)" }}
+            >
+              Our Regional Network
+            </h4>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs" style={{ color: "var(--dark-text-secondary)" }}>
+              <a
+                href="https://tamizhabalconypigeonsafetynets.in/"
+                target="_blank"
+                rel="noopener"
+                className="hover:text-white transition-colors"
+              >
+                Tamizha Balcony Pigeon Safety Nets Chennai
+              </a>
+              <span className="text-slate-600 hidden sm:inline" aria-hidden="true">•</span>
+              <a
+                href="https://www.pigeonsafetycricketnets.in/"
+                target="_blank"
+                rel="noopener"
+                className="hover:text-white transition-colors"
+              >
+                Pigeon Safety &amp; Cricket Nets Andhra Pradesh
+              </a>
+              <span className="text-slate-600 hidden sm:inline" aria-hidden="true">•</span>
+              <a
+                href="https://starbalconysafetynetschennai.com/"
+                target="_blank"
+                rel="noopener"
+                className="hover:text-white transition-colors"
+              >
+                Star Balcony Safety Nets Chennai
+              </a>
+              <span className="text-slate-600 hidden sm:inline" aria-hidden="true">•</span>
+              <a
+                href="https://www.chennaiinvisiblegrills.in/"
+                target="_blank"
+                rel="noopener"
+                className="hover:text-white transition-colors"
+              >
+                Chennai Invisible Grills
+              </a>
+            </div>
+          </div>
+
           {/* Bottom Bar inside panel */}
           <div
-            className="mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12.5px]"
+            className="mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[12.5px]"
             style={{
               borderTop: "1px solid var(--dark-glass-border)",
               color: "var(--dark-text-tertiary)",
