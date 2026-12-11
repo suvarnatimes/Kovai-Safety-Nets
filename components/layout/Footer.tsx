@@ -113,6 +113,7 @@ export default function Footer() {
               </h3>
               <ul className="space-y-2 mb-6">
                 {[
+                  { href: "/pricing/", label: "Pricing & Rate Card" },
                   { href: "/services/", label: "All Services" },
                   { href: "/locations/", label: "All Locations" },
                   { href: "/about/", label: "About Us" },

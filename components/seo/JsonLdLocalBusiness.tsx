@@ -13,7 +13,7 @@ export default function JsonLdLocalBusiness() {
         url: SITE_URL,
         logo: {
           "@type": "ImageObject",
-          url: `${SITE_URL}/images/logo.webp`,
+          url: `${SITE_URL}/images/logo.svg`,
           width: 200,
           height: 60,
         },

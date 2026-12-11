@@ -4,46 +4,76 @@ import Image from "next/image";
 
 const HERO_SLIDES = [
   {
-    src: "/images/services/balcony-safety-nets.webp",
+    src: "/images/services/balcony-safety-nets-2.webp",
     alt: "Balcony safety net installation for apartments in Coimbatore",
     title: "Balcony Safety Nets",
     subtitle: "100% UV-Stabilised Nylon Mesh",
   },
   {
-    src: "/images/services/balcony-invisible-grills.webp",
+    src: "/images/services/balcony-invisible-grills-2.webp",
     alt: "Stainless steel invisible grill installation in Coimbatore",
     title: "Invisible Grills",
     subtitle: "SS 316 Marine Grade Cables",
   },
   {
-    src: "/images/services/pet-safety-nets.webp",
+    src: "/images/services/pigeon-safety-nets-2.webp",
+    alt: "Pigeon safety net installation for balconies in Coimbatore",
+    title: "Pigeon Safety Nets",
+    subtitle: "Humane Bird Exclusion Mesh",
+  },
+  {
+    src: "/images/services/pet-safety-nets-2.webp",
     alt: "Pet safety net for cats and dogs in Coimbatore",
     title: "Pet Safety Nets",
     subtitle: "Cat & Dog Escape-Proof Nets",
   },
   {
-    src: "/images/services/child-safety-nets.webp",
+    src: "/images/services/child-safety-nets-2.webp",
     alt: "Child safety net installation on balcony in Coimbatore",
     title: "Child Safety Nets",
     subtitle: "Fine Mesh Fall Protection",
   },
   {
-    src: "/images/hero-1.jpg",
-    alt: "Professional safety net installers in Coimbatore",
-    title: "Expert Installation",
-    subtitle: "Same Day Free Site Survey",
+    src: "/images/services/staircase-safety-nets-2.webp",
+    alt: "Staircase safety net installation in Coimbatore",
+    title: "Staircase Safety Nets",
+    subtitle: "Duplex & Villa Fall Protection",
   },
   {
-    src: "/images/services/monkey-safety-nets.webp",
-    alt: "Heavy duty monkey safety net for hillside homes in Coimbatore",
-    title: "Monkey Protection Nets",
-    subtitle: "Heavy Duty PP Safety Nets",
-  },
-  {
-    src: "/images/services/apartment-safety-nets.webp",
-    alt: "Comprehensive apartment safety nets in Coimbatore",
+    src: "/images/services/apartment-safety-nets-3.webp",
+    alt: "Comprehensive apartment and shaft safety nets in Coimbatore",
     title: "Apartment Safety Nets",
     subtitle: "Society Wide Netting Solutions",
+  },
+  {
+    src: "/images/services/sports-safety-nets-2.webp",
+    alt: "Sports and cricket turf netting in Coimbatore",
+    title: "Sports Safety Nets",
+    subtitle: "High-Impact Turf & Practice Nets",
+  },
+  {
+    src: "/images/services/cloth-hangers-2.webp",
+    alt: "Ceiling mounted dry clothes hanger in Coimbatore",
+    title: "Dry Clothes Hangers",
+    subtitle: "Pulley-Operated Ceiling Systems",
+  },
+  {
+    src: "/images/services/bird-spikes-2.webp",
+    alt: "Anti-bird spikes installation on ledges in Coimbatore",
+    title: "Bird Spikes",
+    subtitle: "Weatherproof Polycarbonate & SS",
+  },
+  {
+    src: "/images/services/car-parking-nets-2.webp",
+    alt: "Car parking safety net installation in Coimbatore",
+    title: "Car Parking Nets",
+    subtitle: "Vehicle & Shade Protection",
+  },
+  {
+    src: "/images/services/terrace-cover-nets-2.webp",
+    alt: "Terrace cover and monkey protection net in Coimbatore",
+    title: "Terrace Cover Nets",
+    subtitle: "Full Open-Area Protection",
   },
 ];
 

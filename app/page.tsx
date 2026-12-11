@@ -107,8 +107,8 @@ export default function HomePage() {
         {/* Real photo background — darkened & blurred */}
         <div className="absolute inset-0" aria-hidden="true">
           <Image
-            src="/images/hero-1.jpg"
-            alt="Balcony safety net installation"
+            src="/images/services/terrace-cover-nets-3.webp"
+            alt="Balcony and terrace safety net installation"
             fill
             priority
             className="object-cover"
@@ -165,7 +165,7 @@ export default function HomePage() {
               </p>
 
               {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-3 mb-8">
+              <div className="flex flex-col sm:flex-row gap-3 mb-4">
                 <a
                   href={PHONE_URL}
                   id="hero-call-btn"
@@ -180,11 +180,22 @@ export default function HomePage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-secondary-dark"
-                  aria-label="Chat on WhatsApp"
+                  aria-label="Send balcony photo on WhatsApp for instant quote"
                 >
                   <WhatsAppIcon />
-                  WhatsApp Us
+                  WhatsApp (Send Photo)
                 </a>
+              </div>
+
+              {/* Instant Price Calculator Pill */}
+              <div className="mb-8">
+                <Link
+                  href="/pricing/"
+                  className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-full bg-orange-500/15 border border-orange-500/30 text-orange-300 hover:bg-orange-500/25 transition"
+                >
+                  <span>⚡ Instant Online Cost Calculator (From ₹18/sq.ft)</span>
+                  <span>→</span>
+                </Link>
               </div>
 
               {/* Trust strip */}
@@ -432,7 +443,7 @@ export default function HomePage() {
             <div className="relative">
               <div className="rounded-[24px] overflow-hidden border border-white/10 shadow-2xl">
                 <Image
-                  src="/images/services/pet-safety-nets.webp"
+                  src="/images/services/pet-safety-nets-3.webp"
                   alt="Cat safely enjoying the balcony with a pet safety net installed"
                   width={600}
                   height={400}

@@ -37,12 +37,20 @@ module.exports = {
     if (path === "/" || path === "") {
       priority = 1.0;
       changefreq = "daily";
-    } else if (path.startsWith("/services/")) {
+    } else if (path.startsWith("/pricing") || path.startsWith("/services")) {
       priority = 0.9;
-    } else if (path.startsWith("/locations/") || path.startsWith("/blog/")) {
+      changefreq = "weekly";
+    } else if (path.startsWith("/locations") || path.startsWith("/blog")) {
       priority = 0.8;
-    } else if (path === "/gallery/" || path === "/contact/" || path === "/about/" || path === "/testimonials/") {
+      changefreq = "weekly";
+    } else if (
+      path.startsWith("/gallery") ||
+      path.startsWith("/contact") ||
+      path.startsWith("/about") ||
+      path.startsWith("/testimonials")
+    ) {
       priority = 0.8;
+      changefreq = "weekly";
     }
 
     return {

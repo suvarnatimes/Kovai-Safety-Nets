@@ -163,6 +163,72 @@ export const LOCATIONS: Location[] = [
     metaDescription:
       "Safety net installation in Kuniyamuthur, Coimbatore along Palakkad Road. Balcony nets, pigeon nets, coconut tree nets & grills. Free quote: 7708414857.",
   },
+  {
+    slug: "kalapatti",
+    name: "Kalapatti",
+    district: "Coimbatore",
+    description:
+      "Kalapatti is one of Coimbatore's fastest-expanding residential and tech hubs, located immediately adjacent to the Coimbatore International Airport, TIDEL Park, and Avinashi Road. With an influx of modern high-rise gated communities, IT professional apartments, and luxury villas, Kalapatti residents frequently require balcony safety nets, SS 316 marine invisible grills, and pigeon bird exclusion nets. Kovai Safety Nets provides same-day inspections, zero-tile-damage anchoring, and a 5-year warranty across all Kalapatti residential layouts.",
+    landmarks: ["Kalapatti Main Road", "TIDEL Park Coimbatore", "Airport North Zone", "Sharadha Nagar"],
+    metaTitle: "Safety Nets in Kalapatti Coimbatore | Balcony & Pigeon Nets",
+    metaDescription:
+      "Safety net installation in Kalapatti, Coimbatore near TIDEL Park & Airport. Balcony safety nets, invisible grills & pet nets. Free quote: 7708414857.",
+  },
+  {
+    slug: "keeranatham",
+    name: "Keeranatham",
+    district: "Coimbatore",
+    description:
+      "Keeranatham is Coimbatore's premier IT corridor, home to the sprawling CHIL SEZ IT Park, Bosch, Cognizant, and major multi-storey gated residential townships. Because of high-floor balcony elevations in modern apartment towers, residents prioritize child fall protection netting, balcony invisible grills, and bird exclusion nets. Kovai Safety Nets delivers certified, UV-stabilized safety net installations with same-day on-site estimates across Keeranatham and Saravanampatti borders.",
+    landmarks: ["CHIL SEZ IT Park", "Keeranatham Junction", "KGISL Campus", "Saravanampatti Link Road"],
+    metaTitle: "Safety Nets in Keeranatham Coimbatore | CHIL SEZ Apartments",
+    metaDescription:
+      "Expert safety nets in Keeranatham, Coimbatore near CHIL SEZ IT Park. High-rise balcony nets, invisible grills & pigeon nets. Call 7708414857.",
+  },
+  {
+    slug: "sundarapuram",
+    name: "Sundarapuram",
+    district: "Coimbatore",
+    description:
+      "Sundarapuram is a bustling South Coimbatore residential and industrial connector along Pollachi Road, neighboring Eachanari, SIDCO, and Kurichi. Featuring a blend of independent houses, apartments, and educational institutions, properties in Sundarapuram require anti-bird netting for open shafts and balconies, child safety nets, and coconut fall protection nets for tree-dense compounds. Kovai Safety Nets provides fast, affordable safety net installations with a 5-year warranty across Sundarapuram and Eachanari.",
+    landmarks: ["Pollachi Road", "Eachanari Temple Junction", "SIDCO Industrial Estate", "Kurichi Housing Unit"],
+    metaTitle: "Safety Nets in Sundarapuram Coimbatore | Balcony & Bird Nets",
+    metaDescription:
+      "Professional safety nets in Sundarapuram & Eachanari, Coimbatore. Balcony safety nets, invisible grills, pigeon nets & coconut drop nets: 7708414857.",
+  },
+  {
+    slug: "hope-college",
+    name: "Hope College",
+    district: "Coimbatore",
+    description:
+      "Hope College is a prime central residential and educational node on Avinashi Road, connecting Peelamedu to Singanallur and the Civil Aerodrome. Surrounded by premier colleges, hospitals, and apartment complexes, homes in Hope College rely on UV-stabilised pigeon safety nets and child balcony nets to prevent pigeon roosting and fall hazards. Kovai Safety Nets delivers prompt measurement visits and professional installations across Hope College and surrounding avenues.",
+    landmarks: ["Avinashi Road", "Civil Aerodrome Post", "Peelamedu Link", "Fun Republic Mall vicinity"],
+    metaTitle: "Safety Nets Hope College Coimbatore | Avinashi Road Balcony Nets",
+    metaDescription:
+      "Balcony safety nets & pigeon protection netting in Hope College, Coimbatore on Avinashi Road. Same-day inspection & 5-year warranty: 7708414857.",
+  },
+  {
+    slug: "town-hall",
+    name: "Town Hall",
+    district: "Coimbatore",
+    description:
+      "Town Hall is the heritage commercial heart of Coimbatore, encompassing high-density multi-storey residential quarters, commercial-residential mixed buildings, and neighborhoods around Big Bazaar Street and Ukkadam. With narrow open ventilation shafts and multi-floor balconies, Town Hall buildings frequently require duct area safety nets, anti-bird netting, and staircase fall prevention nets. Kovai Safety Nets provides rapid, clean installations with zero drilling damage.",
+    landmarks: ["Big Bazaar Street", "Oppanakara Street", "Coimbatore Junction Railway Station", "Ukkadam Flyover"],
+    metaTitle: "Safety Nets in Town Hall Coimbatore | Duct Area & Pigeon Nets",
+    metaDescription:
+      "Trusted safety net installation in Town Hall & Ukkadam, Coimbatore. Duct area nets, balcony safety nets & pigeon exclusion. Call 7708414857.",
+  },
+  {
+    slug: "ondipudur",
+    name: "Ondipudur",
+    district: "Coimbatore",
+    description:
+      "Ondipudur is an active East Coimbatore residential hub along Trichy Road, connecting Singanallur to Irugur and Palladam Road. Featuring expansive new gated communities, independent villas, and residential apartments, Ondipudur homes require balcony safety netting, invisible grills, and pet fall protection. Kovai Safety Nets guarantees precision installation, rust-proof SS 304 fixtures, and same-day service throughout Ondipudur and Irugur.",
+    landmarks: ["Trichy Road", "Ondipudur Flyover", "Irugur Road", "Singanallur Lake area"],
+    metaTitle: "Safety Nets in Ondipudur Coimbatore | Balcony & Invisible Grills",
+    metaDescription:
+      "Safety net installation in Ondipudur & Irugur, Coimbatore. Balcony safety nets, anti-bird nets & SS invisible grills. Free quote: 7708414857.",
+  },
 ];
 
 export function getLocationBySlug(slug: string): Location | undefined {

@@ -21,7 +21,7 @@ export const BUSINESS = {
     longitude: "76.9558",
   },
   url: "https://www.kovaisafetynets.in",
-  logo: "/images/logo.webp",
+  logo: "/images/logo.svg",
   openingHours: ["Mo-Sa 08:00-20:00", "Su 09:00-18:00"],
   openingHoursDisplay: {
     "Monday – Saturday": "8:00 AM – 8:00 PM",
@@ -37,15 +37,21 @@ export const BUSINESS = {
     "Singanallur",
     "Vadavalli",
     "Saravanampatti",
+    "Kalapatti",
+    "Keeranatham",
     "Kovaipudur",
     "Thudiyalur",
     "Ganapathy",
     "Ramanathapuram",
     "Kuniyamuthur",
+    "Sundarapuram",
+    "Hope College",
+    "Town Hall",
+    "Ondipudur",
     "Pollachi",
     "Sulur",
   ],
-  priceRange: "₹₹",
+  priceRange: "₹18 - ₹180 per sq ft",
 } as const;
 
 export const WHATSAPP_URL = `https://wa.me/${BUSINESS.whatsappNumber}?text=${encodeURIComponent(

@@ -10,6 +10,7 @@ export interface Service {
   installationSteps: { step: string; detail: string }[];
   faqs: { question: string; answer: string }[];
   image: string;
+  images?: string[];
   icon: string;
   metaTitle: string;
   metaDescription: string;
@@ -99,6 +100,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/balcony-safety-nets.webp",
+    images: [
+      "/images/services/balcony-safety-nets.webp",
+      "/images/services/balcony-safety-nets-2.webp",
+      "/images/services/balcony-safety-nets-3.webp",
+    ],
     icon: "🏠",
     metaTitle: "Balcony Safety Nets in Coimbatore | Child & Pet Fall Protection | 7708414857",
     metaDescription:
@@ -190,6 +196,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/pigeon-safety-nets.webp",
+    images: [
+      "/images/services/pigeon-safety-nets.webp",
+      "/images/services/pigeon-safety-nets-2.webp",
+      "/images/services/pigeon-safety-nets-3.webp",
+    ],
     icon: "🕊️",
     metaTitle: "Pigeon Safety Nets in Coimbatore | Anti-Bird Balcony Nets | 7708414857",
     metaDescription:
@@ -282,6 +293,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/balcony-invisible-grills.webp",
+    images: [
+      "/images/services/balcony-invisible-grills.webp",
+      "/images/services/balcony-invisible-grills-2.webp",
+      "/images/services/balcony-invisible-grills-3.webp",
+    ],
     icon: "🔒",
     metaTitle: "Invisible Grills Coimbatore | SS Balcony Grills",
     metaDescription:
@@ -362,6 +378,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/staircase-safety-nets.webp",
+    images: [
+      "/images/services/staircase-safety-nets.webp",
+      "/images/services/staircase-safety-nets-2.webp",
+      "/images/services/staircase-safety-nets-3.webp",
+    ],
     icon: "🪜",
     metaTitle: "Staircase Safety Nets Coimbatore | Kovai Safety Nets",
     metaDescription:
@@ -445,6 +466,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/apartment-safety-nets.webp",
+    images: [
+      "/images/services/apartment-safety-nets.webp",
+      "/images/services/apartment-safety-nets-2.webp",
+      "/images/services/apartment-safety-nets-3.webp",
+    ],
     icon: "🏢",
     metaTitle: "Apartment Safety Nets Coimbatore | Society Solutions",
     metaDescription:
@@ -527,6 +553,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/sports-safety-nets.webp",
+    images: [
+      "/images/services/sports-safety-nets.webp",
+      "/images/services/sports-safety-nets-2.webp",
+      "/images/services/sports-safety-nets-3.webp",
+    ],
     icon: "⚽",
     metaTitle: "Sports Safety Nets Coimbatore | Turf & Cricket Nets",
     metaDescription:
@@ -609,6 +640,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/duct-area-safety-nets.webp",
+    images: [
+      "/images/services/duct-area-safety-nets.webp",
+      "/images/services/duct-area-safety-nets-2.webp",
+      "/images/services/duct-area-safety-nets-3.webp",
+    ],
     icon: "🏛️",
     metaTitle: "Duct Area Safety Nets Coimbatore | Building Shaft Nets",
     metaDescription:
@@ -696,6 +732,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/pet-safety-nets.webp",
+    images: [
+      "/images/services/pet-safety-nets.webp",
+      "/images/services/pet-safety-nets-2.webp",
+      "/images/services/pet-safety-nets-3.webp",
+    ],
     icon: "🐾",
     metaTitle: "Pet Safety Nets Coimbatore | Cat & Dog Balcony Nets",
     metaDescription:
@@ -778,6 +819,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/child-safety-nets.webp",
+    images: [
+      "/images/services/child-safety-nets.webp",
+      "/images/services/child-safety-nets-2.webp",
+      "/images/services/child-safety-nets-3.webp",
+    ],
     icon: "👶",
     metaTitle: "Child Safety Nets Coimbatore | Balcony & Window Nets",
     metaDescription:
@@ -860,7 +906,12 @@ export const SERVICES: Service[] = [
           "Hillside localities including Kovaipudur, Vadavalli, Madukarai, and areas adjacent to the Nilgiri Biosphere commonly face monkey intrusions.",
       },
     ],
-    image: "/images/services/monkey-safety-nets.webp",
+    image: "/images/services/terrace-cover-nets.webp",
+    images: [
+      "/images/services/terrace-cover-nets.webp",
+      "/images/services/terrace-cover-nets-2.webp",
+      "/images/services/terrace-cover-nets-3.webp",
+    ],
     icon: "🐒",
     metaTitle: "Monkey Safety Nets Coimbatore | Anti-Monkey Nets",
     metaDescription:
@@ -944,6 +995,11 @@ export const SERVICES: Service[] = [
       },
     ],
     image: "/images/services/cloth-hangers.webp",
+    images: [
+      "/images/services/cloth-hangers.webp",
+      "/images/services/cloth-hangers-2.webp",
+      "/images/services/cloth-hangers-3.webp",
+    ],
     icon: "👕",
     metaTitle: "Balcony Cloth Drying Hangers Coimbatore | Ceiling Hanger Fitting",
     metaDescription:
@@ -1027,7 +1083,12 @@ export const SERVICES: Service[] = [
           "Inspecting tension once a year (especially before the monsoon) is sufficient. We also offer scheduled cleaning and inspection visits across Coimbatore.",
       },
     ],
-    image: "/images/services/coconut-tree-safety-nets.webp",
+    image: "/images/services/bird-spikes.webp",
+    images: [
+      "/images/services/bird-spikes.webp",
+      "/images/services/bird-spikes-2.webp",
+      "/images/services/bird-spikes-3.webp",
+    ],
     icon: "🥥",
     metaTitle: "Coconut Tree Safety Nets in Coimbatore & Pollachi | Kovai Nets",
     metaDescription:
@@ -1107,7 +1168,12 @@ export const SERVICES: Service[] = [
           "Yes. We have equipped commercial IT parks in Saravanampatti, university buildings in Peelamedu, and multi-tower residential townships across Coimbatore and Tirupur.",
       },
     ],
-    image: "/images/services/industrial-safety-nets.webp",
+    image: "/images/services/car-parking-nets.webp",
+    images: [
+      "/images/services/car-parking-nets.webp",
+      "/images/services/car-parking-nets-2.webp",
+      "/images/services/car-parking-nets-3.webp",
+    ],
     icon: "🏗️",
     metaTitle: "Construction Safety Nets in Coimbatore | Scaffolding & Debris Nets",
     metaDescription:

@@ -79,14 +79,29 @@ export default async function GalleryPage() {
 
   // Method 3: Fallback to initial service images if Cloudinary & DB are both empty
   if (galleryItems.length === 0) {
-    galleryItems = SERVICES.flatMap((service) =>
-      [1, 2, 3].map((n) => ({
-        id: `${service.slug}-${n}`,
-        src: service.image,
-        caption: `${service.title} installation in Coimbatore (Example ${n})`,
-        category: service.slug,
-      }))
-    );
+    const extraGalleries = [
+      { slug: "pigeon-safety-nets", title: "Bird Spikes", base: "bird-spikes" },
+      { slug: "apartment-safety-nets", title: "Car Parking Safety Nets", base: "car-parking-nets" },
+      { slug: "balcony-safety-nets", title: "Terrace Cover Nets", base: "terrace-cover-nets" },
+    ];
+    galleryItems = [
+      ...SERVICES.flatMap((service) =>
+        (service.images && service.images.length > 0 ? service.images : [service.image]).map((imgSrc, idx) => ({
+          id: `${service.slug}-${idx + 1}`,
+          src: imgSrc,
+          caption: `${service.title} installation in Coimbatore (Example ${idx + 1})`,
+          category: service.slug,
+        }))
+      ),
+      ...extraGalleries.flatMap((extra) =>
+        ["", "-2", "-3"].map((suffix, idx) => ({
+          id: `${extra.base}-${idx + 1}`,
+          src: `/images/services/${extra.base}${suffix}.webp`,
+          caption: `${extra.title} installation in Coimbatore (Example ${idx + 1})`,
+          category: extra.slug,
+        }))
+      ),
+    ];
   }
 
   const serviceCategories = SERVICES.map((s) => ({

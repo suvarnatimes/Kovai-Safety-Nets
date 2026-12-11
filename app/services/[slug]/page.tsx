@@ -269,11 +269,11 @@ export default async function ServiceDetailPage({
             {service.title} — Gallery
           </h2>
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
-            {[1, 2, 3].map((n) => (
-              <div key={n} className="rounded-2xl overflow-hidden shadow-md aspect-video border border-black/5">
+            {(service.images && service.images.length > 0 ? service.images : [service.image]).map((imgSrc, idx) => (
+              <div key={imgSrc} className="rounded-2xl overflow-hidden shadow-md aspect-video border border-black/5">
                 <Image
-                  src={service.image}
-                  alt={`${service.title} installation example ${n} — Kovai Safety Nets Coimbatore`}
+                  src={imgSrc}
+                  alt={`${service.title} installation example ${idx + 1} — Kovai Safety Nets Coimbatore`}
                   width={400}
                   height={260}
                   sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 400px"

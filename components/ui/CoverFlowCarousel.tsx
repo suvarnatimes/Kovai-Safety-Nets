@@ -4,16 +4,15 @@ import Image from "next/image";
 import Link from "next/link";
 
 const SLIDES = [
-  { src: "/images/services/balcony-safety-nets.webp", alt: "Balcony safety nets installed in Coimbatore apartment", label: "Balcony Safety Nets", href: "/services/balcony-safety-nets/" },
-  { src: "/images/services/balcony-invisible-grills.webp", alt: "Balcony invisible grills in Coimbatore", label: "Invisible Grills", href: "/services/balcony-invisible-grills/" },
-  { src: "/images/services/pet-safety-nets.webp", alt: "Pet safety nets keeping cats safe on balcony", label: "Pet Safety Nets", href: "/services/pet-safety-nets/" },
-  { src: "/images/services/child-safety-nets.webp", alt: "Child safety nets for family homes", label: "Child Safety Nets", href: "/services/child-safety-nets/" },
-  { src: "/images/services/monkey-safety-nets.webp", alt: "Monkey safety nets for homes near forests", label: "Monkey Safety Nets", href: "/services/monkey-safety-nets/" },
-  { src: "/images/services/staircase-safety-nets.webp", alt: "Staircase safety nets for homes", label: "Staircase Safety Nets", href: "/services/staircase-safety-nets/" },
-  { src: "/images/services/sports-safety-nets.webp", alt: "Sports safety nets for turf and cricket courts", label: "Sports Safety Nets", href: "/services/sports-safety-nets/" },
-  { src: "/images/services/cloth-hangers.webp", alt: "Cloth hanger installation service", label: "Cloth Hangers", href: "/services/cloth-hangers/" },
-  { src: "/images/services/duct-area-safety-nets.webp", alt: "Duct area safety nets", label: "Duct Area Nets", href: "/services/duct-area-safety-nets/" },
-  { src: "/images/services/apartment-safety-nets.webp", alt: "Apartment safety nets installation", label: "Apartment Safety Nets", href: "/services/apartment-safety-nets/" },
+  { src: "/images/services/balcony-safety-nets-3.webp", alt: "Balcony safety nets installed in Coimbatore apartment", label: "Balcony Safety Nets", href: "/services/balcony-safety-nets/" },
+  { src: "/images/services/balcony-invisible-grills-3.webp", alt: "Balcony invisible grills in Coimbatore", label: "Invisible Grills", href: "/services/balcony-invisible-grills/" },
+  { src: "/images/services/pigeon-safety-nets-3.webp", alt: "Pigeon safety nets installed on apartment balcony", label: "Pigeon Safety Nets", href: "/services/pigeon-safety-nets/" },
+  { src: "/images/services/child-safety-nets-3.webp", alt: "Child safety nets for family homes", label: "Child Safety Nets", href: "/services/child-safety-nets/" },
+  { src: "/images/services/staircase-safety-nets-3.webp", alt: "Staircase safety nets for homes", label: "Staircase Safety Nets", href: "/services/staircase-safety-nets/" },
+  { src: "/images/services/sports-safety-nets-3.webp", alt: "Sports safety nets for turf and cricket courts", label: "Sports Safety Nets", href: "/services/sports-safety-nets/" },
+  { src: "/images/services/cloth-hangers-3.webp", alt: "Cloth hanger installation service", label: "Cloth Hangers", href: "/services/cloth-hangers/" },
+  { src: "/images/services/bird-spikes-3.webp", alt: "Anti-bird spikes installed on building ledges", label: "Bird Spikes", href: "/services/pigeon-safety-nets/" },
+  { src: "/images/services/car-parking-nets-3.webp", alt: "Car parking safety nets installation", label: "Car Parking Nets", href: "/services/construction-safety-nets/" },
 ];
 
 const VISIBLE_SIDE = 2;
